@@ -11848,5 +11848,138 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-11-28",
+    "title": "Nov 28, 2026: USD1 briefly slips as WLFI halves, Utexo delays Bitcoin USDT launch, China sets blockchain digital ID rules",
+    "pub": "2026-11-29T08:00:00+09:00",
+    "summary": "The Trump family-linked stablecoin USD1 briefly slipped to about 94 cents on Binance as World Liberty Financial's WLFI token fell by half. Utexo postponed the November 28 public launch of its service for issuing USDT on Bitcoin. Also: China's blockchain digital ID rules, Bitcoin back below $60,000, and Binance's in-principle approval in Bhutan.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-11-28/stablecoin-today_2026-11-28.mp3",
+    "bytes": 3149324,
+    "seconds": 262.346,
+    "notes": [
+      {
+        "title": "World Liberty Financial's WLFI falls about 50% in hours; USD1 briefly drops to 0.941 USDT on Binance",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-trump-usd1-peg-wlfi-crash/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=749830"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Utexo postpones the November 28 public launch of Utexo Mint for Bitcoin-native USDT",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/27/utexo-pushes-back-nov-28-mainnet-launch-for-wider-access/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Japan's FSA warns BeyonBank, formerly BitradeX, over unregistered crypto exchange business",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393380/"
+          ]
+        ]
+      },
+      {
+        "title": "Blockchain game Elemental Knights Online to reopen December 1 under a player-founded company",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393344/"
+          ]
+        ]
+      },
+      {
+        "title": "China publishes blockchain-based decentralized digital ID rules, effective March 1, 2027",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=749834"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393352/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Bitcoin falls back below $60,000; US spot ETFs see eighth straight day of outflows",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-etf-8-day-outflow-november-record/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/28/bitcoin-price-slips-below-60k-as-411m-crypto-liquidations-hit-long-traders/"
+          ]
+        ]
+      },
+      {
+        "title": "Binance gets in-principle approval in Bhutan's Gelephu Mindfulness City, plans Asia hub",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/28/binance-gets-in-principle-approval-for-asia-hub-in-bhutans-gelephu-mindfulness-city/"
+          ]
+        ]
+      },
+      {
+        "title": "Malaysia's Halogen Capital to list a Shariah-compliant spot Bitcoin ETF on December 2",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/wk_luf-w1q_7"
+          ],
+          [
+            "Halogen Capital",
+            "https://www.halogen.my/etf/halogen-shariah-bitcoin-etf/"
+          ]
+        ]
+      },
+      {
+        "title": "Gemini and the Winklevoss twins face a class action over sports prediction markets",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/28/gemini-winklevoss-twins-sued-over-sports-prediction-markets/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Chainflip says a libzmq flaw was the likely entry point for its $12.6 million exploit",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/27/chainflip-traces-12-6m-exploit-to-validator-messaging-library-flaw/"
+          ]
+        ]
+      }
+    ]
   }
 ]
