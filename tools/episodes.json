@@ -12074,5 +12074,229 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-11-30",
+    "title": "Nov 30, 2026: Binance swaps SAFU bitcoin for USDC, WLFI hits new low, India probes stablecoin transfers",
+    "pub": "2026-12-01T08:00:00+09:00",
+    "summary": "Binance moved the last of the bitcoin in its SAFU user protection fund and replaced it with $500 million in USDC. World Liberty's WLFI token hit a new low as a USD1 lending pool on Dolomite was left with little to withdraw, according to reports, and India's Enforcement Directorate searched remittance apps over suspected cross-border transfers made partly with stablecoins. Also: Bhutan's USDT payments deal, JPYC's funding, Russia's curbs on non-resident crypto deals, and bitcoin's worst November since 2018.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-11-30/stablecoin-today_2026-11-30.mp3",
+    "bytes": 4984460,
+    "seconds": 415.285333,
+    "notes": [
+      {
+        "title": "Binance replaces the remaining bitcoin in its SAFU fund with $500 million in USDC, half of its $1 billion target",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+          ]
+        ]
+      },
+      {
+        "title": "WLFI hits a record low of about $0.013 as Dolomite's USD1 lending pool is left with little to withdraw, per reports",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/30/wlfi-price-drops-to-0-013-despite-world-liberty-cutting-dolomite-debt-to-21-5m/"
+          ]
+        ]
+      },
+      {
+        "title": "India's Enforcement Directorate searches Aspora and Dodo Payments over suspected unauthorized transfers of about 40 billion rupees, partly via stablecoins",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/30/indias-ed-searches-aspora-dodo-payments-in-4000-inr-crore-stablecoin-probe/"
+          ]
+        ]
+      },
+      {
+        "title": "Binance Pay, Bhutan's DK Bank and Tether sign an MOU to expand USDT payments in Bhutan",
+        "sources": [
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631110"
+          ]
+        ]
+      },
+      {
+        "title": "JPYC raises 300 million yen from Bank of Yokohama group's Yokohama Capital",
+        "sources": [
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631146"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393563/"
+          ]
+        ]
+      },
+      {
+        "title": "Coincheck says it will give a grace period before using its new clause to sell all crypto in an account",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393519/"
+          ]
+        ]
+      },
+      {
+        "title": "Zaif suspends deposits and withdrawals with domestic exchanges again on the day it resumed them",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393591/"
+          ]
+        ]
+      },
+      {
+        "title": "Bank of Russia suspends crypto deals by non-residents from unfriendly countries for six months from December 1",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/30/russia-suspends-crypto-deals-for-unfriendly-non-residents-for-6-months/"
+          ]
+        ]
+      },
+      {
+        "title": "French Senate approves raising fines on crypto firms that refuse tax information requests to 50,000 euros",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/y3jxb2n5q2p"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin heads for about a 23% drop in November, its worst November since 2018",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+          ]
+        ]
+      },
+      {
+        "title": "Strategy and Metaplanet leave MSCI indexes; Strategy buys 1,195 more bitcoin",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750053"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-metaplanet-strategy-msci-removal/"
+          ]
+        ]
+      },
+      {
+        "title": "21 cryptographers launch the Cryptography Incident Review Group",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079"
+          ]
+        ]
+      },
+      {
+        "title": "Binance to offer over 1,000 Hong Kong-listed stocks and ETFs bought with USDC from December 1",
+        "sources": [
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631121"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/mn9pdrpzie0"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs"
+          ]
+        ]
+      },
+      {
+        "title": "LayerZero develops a hash-based proof system as a second post-quantum path for Zero",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ezeg4g8pj1"
+          ]
+        ]
+      },
+      {
+        "title": "Chainlink ends CCIP support on 11 chains including Zora, Abstract and Lens",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/3qj41g2wb"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/30/chainlink-ends-ccip-support-for-at-least-11-chains-including-zora-abstract-lens/"
+          ]
+        ]
+      },
+      {
+        "title": "Core Scientific secures a $1.125 billion credit facility for AI data centers",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center"
+          ]
+        ]
+      },
+      {
+        "title": "Latin American exchange Buda says data of about 190,000 users was exposed",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/t5ik3p54sw"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/30/buda-com-data-breach-exposes-190000-user-details/"
+          ]
+        ]
+      }
+    ]
   }
 ]
