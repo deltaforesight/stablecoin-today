@@ -12669,5 +12669,318 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-02",
+    "title": "Dec 02, 2026: Fed stablecoin rules may miss GENIUS Act start date, OCC to look into USD1 depeg, frozen USD1 from Binance hack returned",
+    "pub": "2026-12-03T08:00:00+09:00",
+    "summary": "Federal Reserve Vice Chair Michelle Bowman told a House hearing the Fed may not finalize its stablecoin rules before the GENIUS Act takes effect on January 18, 2027. Comptroller Jonathan Gould said the OCC plans to look into USD1's brief loss of its dollar peg, and about 27.8 million frozen USD1 tied to the Binance hack were moved back to Binance. Also: a tenth straight day of spot bitcoin ETF outflows, Metaplanet's Superplanet deal closes, and the Senate Banking Committee advances two SEC nominees.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-02/stablecoin-today_2026-12-02.mp3",
+    "bytes": 5442380,
+    "seconds": 453.436667,
+    "notes": [
+      {
+        "title": "Follow-up: Fed Vice Chair Bowman says the Fed's stablecoin rules may not be final by the GENIUS Act's January 18, 2027 effective date",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/631793"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750227"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: OCC head Gould says the agency plans to look into USD1's brief loss of its dollar peg",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750327"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: World Liberty Financial repays its WLFI-backed borrowing on Dolomite and withdraws all collateral",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394064/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: About 27.8 million frozen USD1 from the Binance hack moved to a Binance deposit address; Binance says it received funds from BitGo",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/02/world-liberty-fi-returns-27-8-million-frozen-usd1-from-binance-hack-wallet/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet"
+          ],
+          [
+            "crypto.news",
+            "https://crypto.news/binance-starts-recovering-frozen-funds-from-6-34-billion-hack-with-bitgo/"
+          ]
+        ]
+      },
+      {
+        "title": "EBA report: USDC is more than 95% of observable EU e-money token market value, euro tokens about 1%",
+        "sources": [
+          [
+            "EBA",
+            "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny"
+          ]
+        ]
+      },
+      {
+        "title": "Bank Negara Malaysia publishes discussion paper on regulating ringgit stablecoins",
+        "sources": [
+          [
+            "マレーシア中銀",
+            "https://www.bnm.gov.my/news-publications/all-news/discussion-paper-on-regulatory-approach-to-malaysian-ringgit-denominated-stablecoins/"
+          ]
+        ]
+      },
+      {
+        "title": "Mynawallet and Kaia DLT Foundation sign memorandum on stablecoins for local government benefit payments in Japan",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394147/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Metaplanet completes 2,100 BTC contribution to Super League, renamed Superplanet, trading as SUPA from December 3",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750415"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394179/"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-metaplanet-superplanet-supa-nasdaq/"
+          ]
+        ]
+      },
+      {
+        "title": "Industry groups present 2027 tax requests to Japan's LDP blockchain caucus; Startale CEO proposes registering a yen stablecoin in the U.S.",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393782/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750184"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/c6kj39hg-l"
+          ]
+        ]
+      },
+      {
+        "title": "Remixpoint to lend 1,200 BTC to SBI Digital Finance on a fixed 180-day term",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394093/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Senate Banking Committee advances SEC nominees Johnson and Levine 24-0",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/i94ddf7axx"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: New York judge temporarily bars Kalshi from offering sports contracts to in-state users under 21",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Moscow Exchange and SPB Exchange begin spot crypto trading; Putin calls for tax rules by year-end",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/631805"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/02/russias-crypto-investments-hit-45b-as-putin-urges-new-tax-rules/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: U.S. spot bitcoin ETFs log a 10th straight day of outflows, $4.18 billion in total",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/4hwyi019uh"
+          ]
+        ]
+      },
+      {
+        "title": "Fidelity confirms it formed a Delaware trust named Fidelity Hyperliquid Fund",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750228"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: XRP Ledger lending activation postponed after formal verification finds issues",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/02/xrp-ledger-delays-lending-launch-after-final-verification-flags-issues/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/krdbzg60vwbl"
+          ]
+        ]
+      },
+      {
+        "title": "Abu Dhabi Securities Exchange to list Grayscale's bitcoin and ether staking ETFs on December 9",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/02/abu-dhabi-securities-exchange-to-list-grayscale-bitcoin-and-ether-etfs-on-december-9/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/5b0j29b6bi2q"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Robinhood lets market makers exchange stock tokens directly for underlying shares via Alpaca",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394164/"
+          ]
+        ]
+      },
+      {
+        "title": "Cardano API provider Blockfrost to shut down its mainnet service on January 31, 2027",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/02/blockfrost-shutting-down-cardano-api-goes-offline-january-31-after-failed-treasury-bid/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Binance serves Abu Dhabi court orders on more than 23,000 bitcoin addresses with tiny payments",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750210"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+          ]
+        ]
+      },
+      {
+        "title": "FBI warns of criminals posing as European venture capitalists to steal crypto from U.S. startups",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Litecoin Foundation tells users of outdated Electrum-LTC wallets to stop using them after losses",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/02/litecoin-foundation-warns-electrum-ltc-users-of-active-exploit-stealing-ltc-through-fee-bumps/"
+          ]
+        ]
+      }
+    ]
   }
 ]
