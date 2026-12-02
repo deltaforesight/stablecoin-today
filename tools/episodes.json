@@ -12298,5 +12298,376 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-01",
+    "title": "Dec 01, 2026: FDIC seeks clarity on failed stablecoin banks, Japan studies stablecoin benefit payments, $103 million SKY sale refills Sky lending pool",
+    "pub": "2026-12-02T08:00:00+09:00",
+    "summary": "FDIC Chairman Travis Hill asked Congress to clarify the GENIUS Act so the Deposit Insurance Fund is not used to resolve an uninsured bank that issues stablecoins. Japan's Digital Agency has begun studying overseas examples of benefit payments in stablecoins, according to NADA News, and a company owned by Sky's co-founder sold $103 million in SKY tokens to a Galaxy-led group to repay borrowing from the stUSDS pool. Also: record monthly outflows from U.S. spot bitcoin ETFs, Anthropic's lattice cryptography papers, and Japan's plan to keep crypto ETFs out of NISA.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-01/stablecoin-today_2026-12-01.mp3",
+    "bytes": 5865164,
+    "seconds": 488.676667,
+    "notes": [
+      {
+        "title": "FDIC Chairman Hill asks Congress to clarify the GENIUS Act so the Deposit Insurance Fund is not used when an uninsured stablecoin-issuing bank fails",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750101"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/01/fdic-seeks-genius-act-changes-for-failed-stablecoin-banks/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Japan's Digital Agency begins studying overseas examples, including Singapore, for benefit payments in stablecoins, per NADA News",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393652/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Sky co-founder's company sells about 3.2 billion SKY to a Galaxy-led group for $103 million, repaying borrowing and adding withdrawal funds to the stUSDS pool",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt"
+          ],
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631497"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Investor losses from the WLFI plunge reach about $1.84 billion, per a Reuters estimate",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393695/"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119"
+          ]
+        ]
+      },
+      {
+        "title": "Netmarble signs an MOU with Kakao, KakaoBank and Kakao Pay on game payments using Korean won stablecoins",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201"
+          ]
+        ]
+      },
+      {
+        "title": "Tether makes USDT available on LayerZero's new Zero blockchain from the first day of mainnet",
+        "sources": [
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631470"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/11/30/tether-deploys-usdt-on-zero-with-layerzero-cross-chain-technology/"
+          ]
+        ]
+      },
+      {
+        "title": "Circle and African exchange Luno sign an MOU to explore uses of USDC, starting with South Africa, Nigeria and Kenya",
+        "sources": [
+          [
+            "Circle",
+            "https://www.circle.com/pressroom/luno-partners-with-circle-to-explore-the-next-generation-of-finance-in-africa"
+          ]
+        ]
+      },
+      {
+        "title": "Japan's government and ruling coalition plan to exclude crypto ETFs, due in 2028, from the NISA program, per the Nikkei",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393976/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750198"
+          ]
+        ]
+      },
+      {
+        "title": "SBI VC Trade completes its money lender registration and plans crypto-backed loans during 2027",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393913/"
+          ]
+        ]
+      },
+      {
+        "title": "Daiwa-affiliated Fintertech adds XRP as collateral for yen loans to companies and sole proprietors",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393734/"
+          ],
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631312"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: A halt in notifications at travel rule system Sygna also affects withdrawals from bitbank and OKJ to Japanese exchanges",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393644/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: U.S. Senate Agriculture Committee approves two CFTC commissioner nominees, each 23-0",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/1-y8ptmau"
+          ]
+        ]
+      },
+      {
+        "title": "Binance did not restrict a former Latin America executive's account for more than a year despite links to drug trafficking networks, the New York Times reports",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/01/binance-served-drug-smugglers-iran-north-korea-even-after-4-3b-pledge-nyt-claims/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: South Korean National Assembly committee passes a bill delaying crypto taxation to January 2029",
+        "sources": [
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631293"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Sberbank begins rolling out crypto wallets in its banking app on December 1",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/amewbpuvzr9"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/01/sberbank-launches-crypto-wallet-in-its-app-opens-bitcoin-ethereum-usdt-trading-in-russia/"
+          ]
+        ]
+      },
+      {
+        "title": "House Democrats plan a bill barring the president, Cabinet members, lawmakers and Supreme Court justices from prediction markets",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750128"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/pqo6632v0"
+          ]
+        ]
+      },
+      {
+        "title": "Vietnam puts into effect an amended anti-money laundering law with 15 indicators of suspicious crypto transactions",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/01/vietnam-introduces-15-red-flags-for-suspicious-crypto-transactions/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: U.S. spot bitcoin ETFs end November with about $6.2 billion in net outflows after nine straight days of withdrawals; bitcoin falls about 23% in the month",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Trump Media borrows about $450 million against bitcoin and buys back all $883.5 million of its remaining convertible notes",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750079"
+          ]
+        ]
+      },
+      {
+        "title": "Hut 8 signs an 18-year, $7.2 billion data center lease with an AI developer; American Bitcoin to receive up to $460 million to leave some sites",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/susnbkmcwam"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Anthropic publishes four theoretical papers on lattice cryptography and says they pose no practical threat to today's security systems",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750080"
+          ],
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631361"
+          ]
+        ]
+      },
+      {
+        "title": "Cosmos Hub halts its chain for about half a day to patch an undisclosed vulnerability, then restarts after an emergency upgrade",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw"
+          ],
+          [
+            "Atarashii Keizai",
+            "https://www.neweconomy.jp/posts/631541"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/zr-ma9aehid"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Zcash coin holders back cutting block times from 25 to 20 seconds with 98.5% of voting coins; mining pool Foundry votes against",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/n0alfq-dzdx"
+          ]
+        ]
+      },
+      {
+        "title": "Fireblocks publishes a method cutting the cost of a quantum-resistant bitcoin transaction from about $60 to about $3",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Abu Dhabi court backs a six-week deadline to hand over assets linked to the Binance hack; about $2.86 billion frozen or recovered",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Brazil's Mercado Bitcoin resumes API trading and trading in its 12 main assets; external wallet transfers remain suspended",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ad6a85rey"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Las Vegas businessman sentenced to 12 years for a $24 million fraud posing as AI-powered crypto mining",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/poemekf3ah"
+          ]
+        ]
+      },
+      {
+        "title": "Fake airdrop notice using the Base name spreads on X from an account with about 1.08 million followers",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/393673/"
+          ]
+        ]
+      }
+    ]
   }
 ]
