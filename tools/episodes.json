@@ -12982,5 +12982,398 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-03",
+    "title": "Dec 03, 2026: Sky co-founder steps down from foundation board, Coinbase and banks clash over stablecoin rewards at the Fed, Circle and Nairobi exchange explore USDC",
+    "pub": "2026-12-04T08:00:00+09:00",
+    "summary": "Sky co-founder Rune Christensen resigned as a director of the Sky Frontier Foundation after the liquidity squeeze at the stUSDS lending pool. Coinbase asked the Federal Reserve to allow exchange-funded stablecoin rewards while the American Bankers Association urged the opposite, and Circle and the Nairobi Securities Exchange agreed to explore USDC and Arc for Kenya's capital markets. Also: bitcoin fell to its lowest level since August 2024 after U.S. agencies urged a faster move to post-quantum cryptography.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-03/stablecoin-today_2026-12-03.mp3",
+    "bytes": 5698988,
+    "seconds": 474.839333,
+    "notes": [
+      {
+        "title": "Follow-up: Sky co-founder Rune Christensen resigns as Sky Frontier Foundation director and becomes an adviser",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Coinbase asks the Fed to allow exchange-funded stablecoin rewards; American Bankers Association files opposing letter",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed"
+          ]
+        ]
+      },
+      {
+        "title": "Circle and Nairobi Securities Exchange sign memorandum to explore USDC and Arc for Kenya's capital markets",
+        "sources": [
+          [
+            "Circle",
+            "https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya"
+          ]
+        ]
+      },
+      {
+        "title": "Thunes agrees to acquire Danish stablecoin and fiat payments firm Januar",
+        "sources": [
+          [
+            "Thunes",
+            "https://www.thunes.com/news/thunes-to-acquire-januar-in-landmark-move-to-redefine-global-payments-interoperability-across-digital-asset-and-fiat-infrastructure/"
+          ]
+        ]
+      },
+      {
+        "title": "Stripe launches managed program for branded virtual cards linked to stablecoin balances",
+        "sources": [
+          [
+            "Stripe",
+            "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program"
+          ]
+        ]
+      },
+      {
+        "title": "Polygon Labs extends its payments service to rival chain Base",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Nomura Research Institute and Digital Asset sign memorandum to bring Canton tokenized assets to Japanese financial institutions",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632017"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750463"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394203/"
+          ]
+        ]
+      },
+      {
+        "title": "NSA urges national security systems to speed up move to post-quantum cryptography; U.S. agencies say AI companies disclosed discoveries affecting cryptography in use",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632036"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750581"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: South Korea's National Assembly passes bill delaying crypto gains tax to January 2029",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/akg_w_-id51"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: California attorney general sues Kalshi over sports contracts",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632127"
+          ]
+        ]
+      },
+      {
+        "title": "SBI-backed B2C2 receives New York BitLicense",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632111"
+          ]
+        ]
+      },
+      {
+        "title": "India's financial intelligence unit fines Kraken about 86.5 million rupees for anti-money-laundering violations",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/03/indias-fiu-fines-kraken-inr-8-64-crore-for-anti-money-laundering-violations/"
+          ]
+        ]
+      },
+      {
+        "title": "Bank of Korea names DAXA to relay cross-border crypto transfer reports as revised foreign exchange law takes effect",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/02/south-korea-taps-daxa-to-relay-crypto-transfer-reports-to-central-bank/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/jbm_ykzomp"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin falls to around $51,000, lowest since August 2024, with about $2 billion liquidated",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750581"
+          ]
+        ]
+      },
+      {
+        "title": "Crypto stocks slide, Strategy down 17%; bitcoin touches realized price for first time since March 2023, Glassnode says",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin mining rewards from 2009 and 2010 move after about 17 years of dormancy",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-dormant-bitcoin-2009-coinbase-moved-1203/"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394292/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Trump Media's bitcoin-backed loans came from Coinbase and Blockchain.com, which took ownership of its collateral",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750600"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: U.S. spot bitcoin ETFs post $190 million net inflow on December 2, first in 11 trading days",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-etf-inflow-basis-unwind/"
+          ]
+        ]
+      },
+      {
+        "title": "BlackRock report: Hyperliquid led seven smart contract blockchains in revenue for the 12 months through September at $748 million",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750478"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/s0xo6enuu"
+          ]
+        ]
+      },
+      {
+        "title": "Solana Foundation targets quantum-resistant backup keys on mainnet by March 31, 2027",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/03/solana-targets-post-quantum-asset-security-by-march-2027/"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394346/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Ethereum Foundation targets post-quantum security by end of 2027",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750494"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Zcash developers plan quantum-resistant signature scheme Bonsai within weeks",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning"
+          ]
+        ]
+      },
+      {
+        "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632031"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750464"
+          ]
+        ]
+      },
+      {
+        "title": "Lido launches Lido Lend with a waiting period on new collateral to screen for stolen funds",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643"
+          ]
+        ]
+      },
+      {
+        "title": "Telegram integrates TON liquid staking into its wallet; former TON Foundation president announces Gram Foundation",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632141"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Dunamu vice chairman and co-founder offers to resign, citing merger review delays and regulation",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/hsqpcdwoicbm"
+          ]
+        ]
+      },
+      {
+        "title": "Broadridge adds connectivity to more than 20 crypto trading venues",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394234/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/gf-l-1z7b"
+          ]
+        ]
+      },
+      {
+        "title": "Hong Kong Exchanges completes tokenized carbon credit settlement pilot",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632101"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/9tg4ak-in84y"
+          ]
+        ]
+      },
+      {
+        "title": "ApeChain bug lets attacker withdraw about 138 million APE worth $9.87 million",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750427"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394329/"
+          ]
+        ]
+      },
+      {
+        "title": "Polkadot DeFi protocol Hydration loses about 1,421 ETH after forged price update",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/03/hydration-exploit-fake-wormhole-price-feed-lets-hacker-drain-2-23m-in-eth/"
+          ]
+        ]
+      }
+    ]
   }
 ]
