@@ -13375,5 +13375,325 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-04",
+    "title": "Dec 04, 2026: JPYC lifts redemption limit to one million yen per transaction, Circle prepares for post-quantum cryptography, FT says OpenAI and Anthropic findings triggered U.S. warning",
+    "pub": "2026-12-05T08:00:00+09:00",
+    "summary": "Japan's yen stablecoin issuer JPYC changed its redemption limit from one million yen per day to one million yen per transaction, and Circle said it is preparing its move to post-quantum cryptography. The Financial Times reported that the U.S. cryptography warning was triggered by undisclosed findings from OpenAI and Anthropic and that RSA-2048 has not been broken. Also: bitcoin fell to around 50,000 dollars and Metaplanet opened the door to selling part of its holdings.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-04/stablecoin-today_2026-12-04.mp3",
+    "bytes": 4317164,
+    "seconds": 359.676667,
+    "notes": [
+      {
+        "title": "JPYC raises redemption limit on JPYC EX to one million yen per transaction",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750712"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632473"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/mexiwzm_eaj"
+          ]
+        ]
+      },
+      {
+        "title": "Circle says it is preparing for post-quantum cryptography; Arc already verifies post-quantum signatures",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/dzfnh1wo-q"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Metaplanet allows sales of about 15% of its bitcoin and drops its 100,000 BTC year-end target",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632565"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750717"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: U.S. cryptography warning was triggered by undisclosed OpenAI and Anthropic findings, RSA-2048 not broken, FT reports",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750657"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394389/"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394387/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: CFTC proposes retail protections for direct clearing, with marketing limits for prediction markets",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/04/cftc-proposal-puts-prediction-markets-under-tighter-retail-safeguards/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: SEC Chair Atkins expects staff to consider tokenized securities rulemaking in the coming months",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750659"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/dgmwc2dgv7nk"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. permitting reform law makes crypto miners and AI data centers bear their electricity service costs",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750656"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs"
+          ]
+        ]
+      },
+      {
+        "title": "Marshall Islands says SEC registration of its on-chain sovereign bond USDM1 is effective",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632595"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Bitcoin falls to around $50,000; holders realized a record $4 billion in losses on Dec. 3",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750776"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-new-low-record-realized-loss-1204/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: U.S. spot bitcoin ETFs see $715.6 million in net outflows on Dec. 3 as volume tops $10 billion",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. economy loses 6,000 jobs in November; unemployment rate falls to 4.0%",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-us-november-jobs-report-payrolls-decline-bitcoin/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Transfers of bitcoin mined in 2009-2010 reach 3,400 BTC over two days",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-dormant-miner-3400-btc-moved-1204/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
+          ]
+        ]
+      },
+      {
+        "title": "Nine Bitcoin developers pledge post-quantum signature proposals by end of January 2027",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632386"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase declares company-wide Code Red on post-quantum protection",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750621"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394374/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: StarkWare plans quantum-resistant layer 1 to replace Ethereum as Starknet's settlement layer",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632426"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Ripple makes XRP Ledger quantum-safe upgrades a top priority for 2027",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750702"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632574"
+          ]
+        ]
+      },
+      {
+        "title": "Hyperliquid makes post-quantum migration its top priority, technical proposal due in Q1 2027",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750796"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394607/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Ethereum targets Dec. 8 for second post-quantum devnet with 65,536 validators",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/04/ethereums-post-quantum-devnet-targets-december-8-launch-with-65536-validators/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/k2nlxjxk2v95"
+          ]
+        ]
+      },
+      {
+        "title": "BNB Chain and Polygon outline plans for post-quantum signature verification",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632419"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632452"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Solana DeFi protocol DeFiTuna to shut down, withdrawals open until Dec. 31",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/04/defituna-shuts-down-solana-dex-sets-dec-31-withdrawal-deadline-after-exploit-drains-treasury/"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. prosecutors charge 21-year-old with stealing at least $6 million from Coinbase customers",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/04/coinbase-scam-doj-charges-bronx-man-21-in-6m-crypto-theft-from-50-users/"
+          ]
+        ]
+      }
+    ]
   }
 ]
