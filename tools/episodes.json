@@ -13695,5 +13695,275 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-05",
+    "title": "Dec 05, 2026: House Democrats seek probe of World Liberty after USD1 depeg, Bitcoin briefly falls to 42,000 dollars, Trump Media hit by margin call",
+    "pub": "2026-12-06T08:00:00+09:00",
+    "summary": "Four House Democrats asked the OCC and the CFTC to investigate World Liberty Financial and to hold back its trust bank charter after its USD1 stablecoin briefly lost its dollar peg. Bitcoin briefly fell to around 42,000 dollars, its lowest level since February 2024, with about 3.75 billion dollars liquidated in 24 hours. Also: Reuters reported a margin call on Trump Media's bitcoin-backed loan, and the CFTC finalized its public-interest rule for prediction markets.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-05/stablecoin-today_2026-12-05.mp3",
+    "bytes": 4681772,
+    "seconds": 390.071333,
+    "notes": [
+      {
+        "title": "Follow-up: House Democrats ask OCC and CFTC to investigate World Liberty Financial and hold its trust bank charter after USD1 depeg",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750835"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/04/world-libertys-wlfi-crash-draws-calls-for-occ-cftc-investigation/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: 19,041 BTC moves out of Metaplanet wallets; sale or custody change unknown",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-metaplanet-19041-btc-moved-1205/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: CFTC approves final rule on public-interest review of prediction market contracts",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750876"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: FinCEN delays MEXC transfer ban to January 9, 2027",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/z2-al2599ma"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+          ]
+        ]
+      },
+      {
+        "title": "Kraken parent Payward wins conditional OCC approval for a trust bank; OKX applies for a charter",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/2hqfsjv5dsnl"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/nkq34bckui"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Bitcoin briefly falls to around 42,000 dollars, lowest since February 2024",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-crash-42k-liquidations-1205/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750809"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+          ]
+        ]
+      },
+      {
+        "title": "OpenAI researcher denies rumor of a classical breakthrough on quantum-hard problems",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750821"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750830"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Trump Media sends 25 million dollars after margin call on bitcoin-backed loan, Reuters reports",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750875"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: U.S. spot bitcoin ETFs see 535.6 million dollars of net outflows on December 4",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-etf-outflow-1-25b-two-days-ibit/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin exchange inflows hit about 133,000 BTC, most since the FTX collapse, CryptoQuant says",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ytr_i83yt"
+          ]
+        ]
+      },
+      {
+        "title": "Aave liquidates 511 million dollars of collateral in this week's sell-off",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/05/aave-cleared-511m-in-liquidations-in-biggest-stress-test/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Fidelity files for spot NEAR and Hyperliquid ETFs",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750874"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/w0jus5_p2"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Arkham labels a 50 BTC transfer as Satoshi-linked; bitcoin dips about 6% and recovers",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/05/satoshi-wallet-movement-bitcoin-price-slides-6-after-arkham-tagged-wallet-moves-50-coin/"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/05/did-satoshi-nakamoto-move-50-btc-amid-market-crash-fact-check/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Ethereum developers drop a major anti-censorship feature from Hegota to prioritize post-quantum signatures",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
+          ]
+        ]
+      },
+      {
+        "title": "Espresso publishes PQSB, a quantum-resistant method for Bitcoin that needs no rule change; effectiveness disputed",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750849"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test"
+          ]
+        ]
+      },
+      {
+        "title": "F2Pool open to backing a post-quantum Bitcoin proposal; Bitcoin Security Consortium asks U.S. authorities to share findings",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750850"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750808"
+          ]
+        ]
+      },
+      {
+        "title": "Binance to move cold wallet holdings to fresh addresses and fund post-quantum research; OKX chief proposes industry fund",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/05/okx-ceo-pledges-10m-to-fund-cryptos-quantum-security-upgrade/"
+          ]
+        ]
+      },
+      {
+        "title": "Base targets a fully post-quantum stack by the end of Q2 2027",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/spg7offkim"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Zcash developers broadly agree to introduce Bonsai post-quantum signatures in December",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-zcash-zec-surge-bonsai-december/"
+          ]
+        ]
+      }
+    ]
   }
 ]
