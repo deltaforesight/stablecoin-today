@@ -13965,5 +13965,125 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-06",
+    "title": "Dec 6, 2026: Iran curbs exchange withdrawals, USDT briefly tops Ethereum, OpenAI and Anthropic downplay crypto threat",
+    "pub": "2026-12-07T08:00:00+09:00",
+    "summary": "Iran's central bank restricted bank withdrawals at eight crypto exchanges, which could make it harder to turn dollar stablecoins into rials. Tether's USDT briefly overtook Ethereum by market value as ether slid, and no USDT traded on the first day of crypto trading at Russia's two main exchanges. OpenAI and Anthropic said the cryptography weaknesses their models found are not an immediate threat.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-06/stablecoin-today_2026-12-06.mp3",
+    "bytes": 2771180,
+    "seconds": 230.84,
+    "notes": [
+      {
+        "title": "Iran restricts bank withdrawals at eight crypto exchanges until December 8",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/s8m4yqlg5e"
+          ]
+        ]
+      },
+      {
+        "title": "USDT briefly overtakes Ethereum by market cap as ETH falls 14%",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/06/tethers-usdt-market-cap-tops-ethereums-as-eth-slides-14-in-24-hours/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: No USDT trades on first day of crypto trading at Russia's two main exchanges",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394825/"
+          ]
+        ]
+      },
+      {
+        "title": "Japan FSA suspends audit firm Yamabuki over crypto-related false financial statements",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394740/"
+          ],
+          [
+            "FSA",
+            "https://www.fsa.go.jp/news/r8/sonota/20261204-1/20261204.html"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Bitcoin dips to about $41,000, rebounds to $44,600 after OpenAI and Anthropic statement",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat"
+          ]
+        ]
+      },
+      {
+        "title": "US spot bitcoin ETFs' holdings show about $30 billion in unrealized losses: Bloomberg",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394805/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: 189 early mining rewards, 9,450 BTC, have moved this week",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-early-bitcoin-50btc-rewards-moved-arkham-1205/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: OpenAI and Anthropic say cryptography weaknesses are not an immediate threat",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/8xgw655ma"
+          ]
+        ]
+      },
+      {
+        "title": "River moves 32,231 BTC out of its public cold-storage address",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+          ]
+        ]
+      }
+    ]
   }
 ]
