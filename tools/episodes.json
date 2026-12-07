@@ -14085,5 +14085,301 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-07",
+    "title": "Dec 7, 2026: Yen stablecoin payments open to merchants, BIS on foreign stablecoin demand, NSA weighs curbs on AI cryptography research",
+    "pub": "2026-12-08T08:00:00+09:00",
+    "summary": "Japan's Angoya opened its Stable Pay service, which lets shoppers pay by bank transfer while merchants receive the yen stablecoin JPYC. A BIS bulletin says most dollar stablecoins are held outside the US and that inflows lower Treasury bill yields and lift the dollar. Reuters reported the NSA is weighing restrictions on AI-powered cryptography research, and the Ethereum Foundation urged Tornado Cash users to withdraw.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-07/stablecoin-today_2026-12-07.mp3",
+    "bytes": 4019948,
+    "seconds": 334.916,
+    "notes": [
+      {
+        "title": "Angoya opens Stable Pay, letting merchants receive JPYC from bank-transfer payments",
+        "sources": [
+          [
+            "CoinPost (press release)",
+            "https://coinpost.jp/?post_type=pressrelease&p=750770"
+          ]
+        ]
+      },
+      {
+        "title": "BIS: most dollar stablecoins are held abroad; inflows lower T-bill yields and lift the dollar",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633020"
+          ],
+          [
+            "BIS",
+            "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar"
+          ]
+        ]
+      },
+      {
+        "title": "SBI invests in tokenized settlement platform Seturion",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/5lwzpvadtkc9"
+          ]
+        ]
+      },
+      {
+        "title": "Metaplanet changes how it counts BTC holdings and mNAV",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633014"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: NSA weighs restrictions on AI-powered cryptography research; Google also paused work",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632952"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
+          ]
+        ]
+      },
+      {
+        "title": "UK to allow stablecoin settlement in its Digital Securities Sandbox from 2027; permanent tokenization rules targeted by mid-2028",
+        "sources": [
+          [
+            "HM Treasury",
+            "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Bitcoin rebounds to about $48,000 after a ninth straight weekly loss",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-rebounds-48k-short-squeeze-1207/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: US spot bitcoin ETFs post second-largest weekly outflow; IBIT's biggest week of outflows",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Early miner's moves reach 14,450 BTC; 43,079 long-dormant BTC moved since Dec 3",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750929"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/07/mystery-2009-bitcoin-miner-moves-673m-while-43079-dormant-btc-wake-up/"
+          ]
+        ]
+      },
+      {
+        "title": "Strategy buys 500 BTC and repurchases $292.7 million of STRC",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/xm5bhs0hw4"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses"
+          ]
+        ]
+      },
+      {
+        "title": "Smarter Web sells 805 BTC to repay Coinbase loan",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/07/smarter-web-sells-805-bitcoin-at-44400-to-repay-coinbase-loan-cuts-btc-treasury-by-28/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Binance moves about 340,000 BTC to eight new addresses",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=750941"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/07/binance-moves-15-billion-in-bitcoin-to-cold-wallets-under-post-quantum-plan/"
+          ]
+        ]
+      },
+      {
+        "title": "Vitalik Buterin says Ethereum's BLS12-381 is no longer comfortably safe",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/z8yhbyt081n5"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/394842/"
+          ]
+        ]
+      },
+      {
+        "title": "Lloyds launches wallet for tokenized deposits and money market funds",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/smg9ak9nc"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register"
+          ]
+        ]
+      },
+      {
+        "title": "DTCC and Broadridge plan onchain proxy voting for tokenized stocks in H1 2027",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/x03uxvx20s68"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: XRP Ledger tests quantum-safe signatures without stopping its testnet",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/31itiwtlb2kr"
+          ]
+        ]
+      },
+      {
+        "title": "Sui targets quantum-resistant account signatures on mainnet in Q1 2027",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/632969"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum Foundation says BN254 is unsafe and urges Tornado Cash users to withdraw",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/8qxqjrpfa"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633031"
+          ]
+        ]
+      },
+      {
+        "title": "Bebop loses about $5.3 million from two market makers; $5.24 million frozen",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/07/bebop-exploit-drains-5-3m-from-market-makers-via-signature-flaw-5-24m-frozen/"
+          ]
+        ]
+      },
+      {
+        "title": "IOTA pauses its EVM after a cross-chain USDT incident",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/07/iota-investigates-300k-usdt-incident-as-evm-network-stays-offline/"
+          ]
+        ]
+      },
+      {
+        "title": "Dory exploit on Arbitrum: about $2.31 million in tokens sold",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/06/dory-exploit-on-arbitrum-attacker-sweeps-2250-wallets-mints-1m-dory-in-2-31m-attack/"
+          ]
+        ]
+      }
+    ]
   }
 ]
