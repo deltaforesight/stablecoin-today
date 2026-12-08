@@ -14381,5 +14381,444 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-08",
+    "title": "Dec 8, 2026: ICE to accept USDC as futures margin, Tether plans Ethena investment, Qivalis rolls out euro stablecoin",
+    "pub": "2026-12-09T08:00:00+09:00",
+    "summary": "ICE Futures U.S. will accept Circle's USDC as margin for crypto futures from December 21. Tether plans a strategic investment in Ethena, which will start lending USDT to institutions in early 2027, and bank-owned Qivalis began rolling out its euro stablecoin EURqi on Ethereum. Bitcoin developers also published a post-quantum upgrade design backed by a group of nine firms.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-08/stablecoin-today_2026-12-08.mp3",
+    "bytes": 5868908,
+    "seconds": 488.98,
+    "notes": [
+      {
+        "title": "ICE Futures U.S. to accept USDC as margin for crypto futures from December 21",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-ice-usdc-futures-collateral-1208/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours"
+          ]
+        ]
+      },
+      {
+        "title": "Tether plans investment in Ethena; Ethena to lend USDT to institutions from Q1 2027",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/k4vxytnvube"
+          ]
+        ]
+      },
+      {
+        "title": "Bank-owned Qivalis begins rolling out euro stablecoin EURqi on Ethereum",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners"
+          ]
+        ]
+      },
+      {
+        "title": "Paxos launches PATH to move its tokens across chains without bridges",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/9qacue0hm85d"
+          ]
+        ]
+      },
+      {
+        "title": "Appeals court upholds dismissal of suit seeking Circle reissue of misdirected USDC",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/08/us-appeals-court-rejects-1m-usdc-recovery-lawsuit-against-circle/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/68x2lw374nc"
+          ]
+        ]
+      },
+      {
+        "title": "MetaMask and MoonPay let users receive pay that converts into mUSD",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/zjj5spuavf"
+          ]
+        ]
+      },
+      {
+        "title": "Coincheck ends photo-based ID checks; My Number card required from December 22",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395220/"
+          ]
+        ]
+      },
+      {
+        "title": "Remixpoint drops warrant financing for bitcoin purchases",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751084"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-remixpoint-btc-policy-no-warrant-1208/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/nf4vtewfz_tq"
+          ]
+        ]
+      },
+      {
+        "title": "EU proposes KuCoin transaction ban in Russia sanctions; Austria orders KuCoin EU to halt",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/c_8076kecnoo"
+          ]
+        ]
+      },
+      {
+        "title": "Senate moves four SEC and CFTC nominees toward final confirmation",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/g3x6pi2nzha"
+          ]
+        ]
+      },
+      {
+        "title": "Abu Dhabi regulator reviews Binance governance after October theft",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/07/abu-dhabi-regulator-reviews-binance-governance-after-6-3b-crypto-hack/"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633258"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/v84anlberyu1"
+          ]
+        ]
+      },
+      {
+        "title": "ECB to begin Pontes testing on May 3, 2027 with 34 participants",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/sfui_p_ylba5"
+          ]
+        ]
+      },
+      {
+        "title": "Iran central bank plans to reconnect payment gateways for three exchanges",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/pnk-fw5bbk"
+          ]
+        ]
+      },
+      {
+        "title": "US spot bitcoin ETFs take in $214 million on December 7",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump"
+          ]
+        ]
+      },
+      {
+        "title": "Strive becomes second-largest public company bitcoin holder",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633534"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/a9y_lesyi9f8"
+          ]
+        ]
+      },
+      {
+        "title": "Ionic Digital sells all its bitcoin and plans to exit mining",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751137"
+          ]
+        ]
+      },
+      {
+        "title": "Empery Digital sells remaining bitcoin and repays loans",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-empery-digital-sells-all-btc-1208/"
+          ]
+        ]
+      },
+      {
+        "title": "Early miner moves 18,450 bitcoin from 2009-2010, then pauses",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751144"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin developers publish post-quantum upgrade design; nine-firm group pledges support",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-pq-upgrade-design-shrincs-p521-1208/"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751042"
+          ]
+        ]
+      },
+      {
+        "title": "NYT: Weakness found by Anthropic and OpenAI concerns elliptic-curve cryptography",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-nyt-anthropic-openai-elliptic-curve-weakness-1208/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751066"
+          ]
+        ]
+      },
+      {
+        "title": "Tempo forms post-quantum readiness group with 27 partners",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/fs1s-pm6l"
+          ]
+        ]
+      },
+      {
+        "title": "Aptos plans quantum-resistant wallets by year-end",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/o5_e7cllng7"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum targets January 26, 2027 for Glamsterdam mainnet",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/08/ethereums-next-upgrade-targets-january-2027-after-hoodi-testnet-plan/"
+          ]
+        ]
+      },
+      {
+        "title": "Zcash poll backs quantum-resistant signatures for transparent transactions",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751083"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/pt-9ged0so"
+          ]
+        ]
+      },
+      {
+        "title": "Chainalysis acquires AI-agent payments startup Gen Labs",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal"
+          ]
+        ]
+      },
+      {
+        "title": "UBS partners with Galaxy to move wealth clients' crypto into spot ETPs",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ps1ln1sx_8ob"
+          ]
+        ]
+      },
+      {
+        "title": "DBS launches tokenized physical gold from one gram",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/5ihpu_tus"
+          ]
+        ]
+      },
+      {
+        "title": "Tornado Cash sees $44 million net outflows; about 90% of funds unmoved",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains"
+          ]
+        ]
+      },
+      {
+        "title": "Polygon sets Salvador hard fork for December 14 to move about 70 million POL",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/08/polygon-moves-salvador-hard-fork-to-december-14-to-recover-70-million-pol/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitkey says 8,708 customer email addresses exposed via AfterShip",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/tlspsos-sw4"
+          ]
+        ]
+      },
+      {
+        "title": "ApeChain plans restart after outside review of its fix",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/3v7tad6-w"
+          ]
+        ]
+      },
+      {
+        "title": "MSTFinance loses about $2.6 million in flash loan attack",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/07/mstfinance-reportedly-loses-2-6m-in-flash-loan-attack-on-bnb-chain/"
+          ]
+        ]
+      }
+    ]
   }
 ]
