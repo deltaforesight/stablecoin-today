@@ -14820,5 +14820,378 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-09",
+    "title": "Dec 9, 2026: UK approves USDC and EURC for sandbox settlement, SEC proposes broker-dealer crypto rules, Anthropic bans Claude from code-breaking",
+    "pub": "2026-12-10T08:00:00+09:00",
+    "summary": "Circle says UK regulators approved USDC and EURC as settlement assets in the Digital Securities Sandbox, and the yen stablecoin JPYC can now buy airport train tickets in South Korea through LINE. The SEC proposed broker-dealer crypto rules with a 2% haircut for GENIUS-compliant payment stablecoins, and the Labor Department finalized its 401(k) rule. Anthropic banned using Claude to develop ways to break widely used cryptography, and GameStop sold all of its bitcoin.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-09/stablecoin-today_2026-12-09.mp3",
+    "bytes": 4667372,
+    "seconds": 388.872,
+    "notes": [
+      {
+        "title": "Follow-up: Circle says UK regulators approved USDC and EURC as settlement assets in the Digital Securities Sandbox",
+        "sources": [
+          [
+            "Circle",
+            "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/09/uk-regulators-allow-usdc-eurc-for-sandbox-settlement/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/2mxg6vo1y"
+          ]
+        ]
+      },
+      {
+        "title": "LINE NEXT sells Korea AREX airport train tickets payable in JPYC",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395524/"
+          ]
+        ]
+      },
+      {
+        "title": "41 Japanese banks to move tokenized deposit trial into live use in January 2027 (Nikkei)",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395397/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751294"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/sov2hnchs"
+          ]
+        ]
+      },
+      {
+        "title": "LDP project team drafts call for tokenized JGB and MMF roadmap within the fiscal year (Nikkei)",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633733"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751294"
+          ]
+        ]
+      },
+      {
+        "title": "SEC proposes broker-dealer crypto capital and custody rules, with a 2% haircut for GENIUS-compliant payment stablecoins",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633720"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities"
+          ]
+        ]
+      },
+      {
+        "title": "Labor Department finalizes 401(k) rule with safe harbor covering alternative assets including crypto",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751216"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks"
+          ]
+        ]
+      },
+      {
+        "title": "CFTC Chair Selig plans protections for software developers",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal"
+          ]
+        ]
+      },
+      {
+        "title": "SEC closed preliminary inquiry into World Liberty Financial in February 2025 (POGO)",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/117dhtddny"
+          ]
+        ]
+      },
+      {
+        "title": "Senate defense bill would bar military and intelligence insider trading on prediction markets",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition"
+          ]
+        ]
+      },
+      {
+        "title": "GameStop sells all its bitcoin",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751198"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Spot bitcoin ETFs take in $418 million on December 8",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Early miner has moved about 19,300 BTC since December 3, none to exchanges",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/meby9yjgg"
+          ]
+        ]
+      },
+      {
+        "title": "Anthropic bans using Claude to develop ways to break widely used cryptography",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751205"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption"
+          ]
+        ]
+      },
+      {
+        "title": "Microsoft calls for legal limits on code-breaking AI",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633716"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751209"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws"
+          ]
+        ]
+      },
+      {
+        "title": "Google researchers model a 13-machine quantum attack on bitcoin keys",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751384"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Bitcoin post-quantum design adds secp256k1 option",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751338"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/c8r4sd3af"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Ethereum Foundation declares post-quantum 'war mode'",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633739"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode"
+          ]
+        ]
+      },
+      {
+        "title": "NEAR brings forward hybrid post-quantum consensus to Q1 2027",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/09/near-accelerates-quantum-security-plan-with-february-consensus-upgrade/"
+          ]
+        ]
+      },
+      {
+        "title": "Broadridge pilots tokenizing its own shares",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751218"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business"
+          ]
+        ]
+      },
+      {
+        "title": "Cboe and Ondo sign MOU on US tokenized stock venue",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/eybhx3ro2b"
+          ]
+        ]
+      },
+      {
+        "title": "Singapore Exchange prepares to enter prediction markets (Bloomberg)",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751319"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/0ow3emdl6g7j"
+          ]
+        ]
+      },
+      {
+        "title": "Polymarket's $1 billion raise delayed, FT reports",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount"
+          ]
+        ]
+      },
+      {
+        "title": "Amber Group seeks buyer below previous valuation",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/aybk0tt7v"
+          ]
+        ]
+      },
+      {
+        "title": "Kraken launches dirham trading in the UAE",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/08/kraken-takes-regulated-crypto-trading-live-in-uae-after-vara-approval/"
+          ]
+        ]
+      },
+      {
+        "title": "Megaport confirms five Latitude.sh servers compromised",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751345"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: ApeChain resumes operations",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395554/"
+          ]
+        ]
+      }
+    ]
   }
 ]
