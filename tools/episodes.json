@@ -15193,5 +15193,452 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-10",
+    "title": "Dec 10, 2026: OCC to finish GENIUS Act AML rules early, Tether's excess reserves fall, Fed raises rates",
+    "pub": "2026-12-11T08:00:00+09:00",
+    "summary": "OCC head Jonathan Gould says the GENIUS Act's illicit-finance rules will be done before the January 18 deadline, Tether says its excess reserves fell to just above $6 billion, and Japan's Aplus now lets card points be swapped for the yen stablecoin JPYSC. The EU reached a political deal on the digital euro, the Fed raised rates and signaled two more hikes in 2027, and 83 crypto firms pledged to publish post-quantum roadmaps.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-10/stablecoin-today_2026-12-10.mp3",
+    "bytes": 5900012,
+    "seconds": 491.576667,
+    "notes": [
+      {
+        "title": "OCC's Gould says GENIUS Act illicit-finance rules will beat the January 18 deadline",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/5qq8e8yhrz5"
+          ]
+        ]
+      },
+      {
+        "title": "Tether says excess reserves fell to just above $6 billion",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/2dhluff52"
+          ],
+          [
+            "The Information",
+            "https://www.theinformation.com/newsletters/the-information-finance/tethers-capital-cushion-squeezed-crypto-market-rout"
+          ]
+        ]
+      },
+      {
+        "title": "Aplus adds yen stablecoin JPYSC as a card points reward",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633858"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395702/"
+          ]
+        ]
+      },
+      {
+        "title": "Anchorage Digital plans adiUSD on ADI Chain in early 2027",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/pwo0uq-8r5u"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Dolomite's USD1 pool has under one cent available to withdraw",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch"
+          ]
+        ]
+      },
+      {
+        "title": "Mitsubishi UFJ Trust and partners issue a 34.1 billion yen real estate security token",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751466"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633848"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395661/"
+          ]
+        ]
+      },
+      {
+        "title": "Digital Currency Innovation Organization sets up tokenized deposit working groups",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395718/"
+          ]
+        ]
+      },
+      {
+        "title": "Shizuoka Financial Group and Shizuoka Railway start a local digital currency trial",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633915"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Remixpoint to buy up to 500 million yen of bitcoin",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751590"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395776/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/6i5fuorgn"
+          ]
+        ]
+      },
+      {
+        "title": "EU reaches political deal on the digital euro",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633936"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules"
+          ]
+        ]
+      },
+      {
+        "title": "Sen. Lummis introduces the HOLD Act for crypto ETFs in a chain split",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751398"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork"
+          ]
+        ]
+      },
+      {
+        "title": "SEC trading division prioritizes a self-custody wallet framework",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-sec-self-custody-wallet-hong-kong-tax-1210/"
+          ]
+        ]
+      },
+      {
+        "title": "SEC staff give no-action relief to Fiat Chain's WIT token",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/q1vq-np0f"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/10/sec-grants-no-action-relief-to-fiat-chains-wit-voting-token/"
+          ]
+        ]
+      },
+      {
+        "title": "Hong Kong extends fund tax breaks to crypto",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/zwau_0mi2"
+          ]
+        ]
+      },
+      {
+        "title": "FATF starts fast-track review of countries lagging on crypto standards",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751565"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/07asfumtiph"
+          ]
+        ]
+      },
+      {
+        "title": "US House passes stock trading ban; crypto-inclusive rival bill fails",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751491"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Defense bill would extend the Fed CBDC ban to June 2031",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ah1x3ursc"
+          ]
+        ]
+      },
+      {
+        "title": "French lawmakers propose prison terms for privacy coin and mixer use",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/395660/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/levyf1e6cdl"
+          ]
+        ]
+      },
+      {
+        "title": "Fed raises rates to 4.00-4.25% and signals two more hikes in 2027",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751397"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+          ]
+        ]
+      },
+      {
+        "title": "568 BTC dormant for over 15 years moves",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751647"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214"
+          ]
+        ]
+      },
+      {
+        "title": "83 crypto firms pledge to publish post-quantum roadmaps",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633927"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751401"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Solana Foundation forms a post-quantum working group with 60+ firms",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633925"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/10/solana-targets-2027-quantum-upgrades-with-binance-coinbase-and-60-other-firms/"
+          ]
+        ]
+      },
+      {
+        "title": "Upbit moves its bitcoin to new cold wallets",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197"
+          ]
+        ]
+      },
+      {
+        "title": "Vitalik Buterin floats SHA3-384 for Ethereum",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751544"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/10/vitalik-buterin-proposes-sha3-384-upgrade-for-ethereum-security/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/b9wbo0z9s10"
+          ]
+        ]
+      },
+      {
+        "title": "Canton Network to enable post-quantum signatures on December 19",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751485"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/10/canton-surges-over-5-as-network-moves-up-post-quantum-upgrade-timeline/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Sui supports post-quantum signatures on mainnet",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/633877"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/f244d-w1q"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/09/sui-brings-post-quantum-signatures-to-mainnet-ahead-of-2027-roadmap/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Anthropic estimates cost of breaking elliptic curves (NYT)",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-anthropic-ecc-attack-cost-solana-pq-group-1210/"
+          ]
+        ]
+      },
+      {
+        "title": "Clear Street to clear trades on NYSE-affiliated tokenized stock venue",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
+          ]
+        ]
+      },
+      {
+        "title": "Nasdaq targets 2027 launch for Latitude ATS",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board"
+          ]
+        ]
+      },
+      {
+        "title": "OP Labs lays off about half its staff",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/o_jop-rq07h"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says"
+          ]
+        ]
+      },
+      {
+        "title": "Polymarket lists perps on private companies",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/4fny7wc44lc6"
+          ]
+        ]
+      },
+      {
+        "title": "Binance fixes flaw that exposed users' trades",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/nedno5emi"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/09/binance-says-no-funds-lost-after-gcsa-flags-trade-visibility/"
+          ]
+        ]
+      }
+    ]
   }
 ]
