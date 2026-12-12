@@ -16032,5 +16032,208 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-12",
+    "title": "Dec 12, 2026: Hylo stablecoin exploit burns 9.86M hyUSD, Mesh buys Brazil's Aurex, GYEN suit claims dropped",
+    "pub": "2026-12-13T08:00:00+09:00",
+    "summary": "Hylo, a stablecoin protocol on Solana, was exploited, burning about 9.86 million hyUSD from its Earn Pool. Payments company Mesh acquired Brazil's Aurex to connect stablecoins with the Pix network, and two plaintiffs dropped claims in a class action against Coinbase over the yen stablecoin GYEN. Also: a move to overturn the CFTC's prediction market rule and Ledger's widened security fix.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-12/stablecoin-today_2026-12-12.mp3",
+    "bytes": 3669164,
+    "seconds": 305.668667,
+    "notes": [
+      {
+        "title": "Hylo stablecoin protocol on Solana exploited; 9.86 million hyUSD burned from its Earn Pool",
+        "sources": [
+          [
+            "Hylo（X）",
+            "https://x.com/hylo_so/status/2131576253475946896"
+          ],
+          [
+            "Hylo（X、報奨金）",
+            "https://x.com/hylo_so/status/2131594786154881122"
+          ]
+        ]
+      },
+      {
+        "title": "Mesh acquires Brazil's Aurex to connect stablecoins with the Pix payment network",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/g5omqgg33v"
+          ]
+        ]
+      },
+      {
+        "title": "Two plaintiffs drop claims in Coinbase class action over yen stablecoin GYEN",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/hq4r1dg0q"
+          ]
+        ]
+      },
+      {
+        "title": "Rep. Dina Titus moves to overturn the CFTC's prediction market rule",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ot6hyv39x5s"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. Commerce Department requires export licenses for four quantum computing items",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-us-export-license-quantum-technology-encryption-1212/"
+          ]
+        ]
+      },
+      {
+        "title": "ECB considers a crypto-agile design for the digital euro",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-ecb-digital-euro-cryptoagility-cipollone-ai-1212/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says"
+          ]
+        ]
+      },
+      {
+        "title": "UK authorities seek to freeze 3.1 million dollars in crypto tied to Russia sanctions evasion",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/7szrvsnldr"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin rebounds to about 47,700 dollars as it nears a record weekly losing streak",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-senate-stopgap-passed-nasdaq-100-anthropic-1212/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin hashprice falls to a record low of about 21 dollars per petahash per day",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751876"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/3s2tc44hz13e"
+          ]
+        ]
+      },
+      {
+        "title": "MetaMask plans a seamless move to quantum- and AI-resistant cryptography",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751877"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/396142/"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/11/ethereum-and-metamask-advance-hash-based-defenses-against-quantum-risk/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin developer James O'Beirne proposes Hashcover, a minimal opt-in quantum upgrade",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751927"
+          ]
+        ]
+      },
+      {
+        "title": "BiT Global to move WBTC's bitcoin reserves to new addresses with BitGo",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/11/wbtc-to-shift-bitcoin-reserves-to-new-addresses-over-quantum-risk/"
+          ]
+        ]
+      },
+      {
+        "title": "Bittensor activates V500 upgrade letting wallets add quantum-resistant keys",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/11/bittensors-post-quantum-rollout-gives-validators-a-december-17-deadline/"
+          ]
+        ]
+      },
+      {
+        "title": "Payward offered about 2 billion dollars for FalconX in late 2025, CoinDesk reports",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/f4dljbygy76p"
+          ]
+        ]
+      },
+      {
+        "title": "Two TON Core developers and a TON Foundation executive step down",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/11/tons-core-leadership-exits-as-telegram-expands-its-blockchain-role/"
+          ]
+        ]
+      },
+      {
+        "title": "Ledger finds seven more apps affected by its signing randomness flaw and releases fixes",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-ledger-sdk-randomness-flaw-seven-more-apps-1212/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=751878"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin"
+          ]
+        ]
+      }
+    ]
   }
 ]
