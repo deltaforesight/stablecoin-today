@@ -16326,5 +16326,239 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-14",
+    "title": "Dec 14, 2026: Circle sets March 2027 post-quantum key target, SBI and Kbank to test JPYSC remittances, Tether froze $3.7B in 2026",
+    "pub": "2026-12-15T08:00:00+09:00",
+    "summary": "Circle is targeting March 31, 2027 to harden its most sensitive USDC keys for the post-quantum era, SBI and South Korea's Kbank agreed to explore stablecoin remittances with a JPYSC proof of concept, Matsuya Ginza began a USDC and JPYC payment trial, Tether said it froze over 3.7 billion dollars of illicit USDT in 2026, and UK lawmakers opened a stablecoin inquiry. Also: bitcoin ended a nine-week losing streak, Strategy and Bitmine kept buying, Etherscan disclosed a server breach, and Conflux recovered after an emergency hard fork.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-14/stablecoin-today_2026-12-14.mp3",
+    "bytes": 4473135,
+    "seconds": 279.498594,
+    "notes": [
+      {
+        "title": "Circle targets March 31, 2027 to harden its most sensitive keys for the post-quantum era",
+        "sources": [
+          [
+            "Circle",
+            "https://www.circle.com/blog/circles-post-quantum-readiness-targets"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/14/circle-sets-march-2027-target-for-post-quantum-crypto-readiness-plan/"
+          ]
+        ]
+      },
+      {
+        "title": "SBI and Kbank agree to explore Japan-Korea stablecoin remittances, with a JPYSC proof of concept",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/634577"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments"
+          ]
+        ]
+      },
+      {
+        "title": "Matsuya Ginza starts a USDC and JPYC in-store payment trial running to February 28, 2027",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752089"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/396396/"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/634540"
+          ]
+        ]
+      },
+      {
+        "title": "Tether says it froze more than $3.7 billion of illicit USDT in 2026",
+        "sources": [
+          [
+            "Tether",
+            "https://tether.io/news/tether-froze-more-than-3-7-billion-in-illicit-assets-in-2026-from-north-koreas-binance-hack-to-irans-sanctioned-wallets/"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/14/tether-says-it-froze-3-7b-in-illicit-usdt-in-2026-including-1-7b-linked-to-binance-hack/"
+          ]
+        ]
+      },
+      {
+        "title": "UK Treasury Committee opens an inquiry into stablecoins, the digital pound and tokenization",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/f36twuwzr8l"
+          ]
+        ]
+      },
+      {
+        "title": "bitbank warns its OMG price is about 18% above other exchanges",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/396376/"
+          ]
+        ]
+      },
+      {
+        "title": "Cayman court strips BitMart's parent board of power and appoints provisional liquidators",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ofpnvpt20"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Bitcoin ends a nine-week losing streak",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+          ]
+        ]
+      },
+      {
+        "title": "Strategy buys 500 BTC and raises its preferred buyback limit to $5 billion",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion"
+          ]
+        ]
+      },
+      {
+        "title": "Bitmine buys 7,578 ETH and repurchases about $121 million of shares",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142"
+          ]
+        ]
+      },
+      {
+        "title": "3,901 BTC moves from an address dormant for six years",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073"
+          ]
+        ]
+      },
+      {
+        "title": "BOJ Tankan: large manufacturers at +27; a 1.5% rate hike is expected this week",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-boj-tankan-manufacturers-27-rate-hike-1214/"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum unstaking queue grows to about 1.47 million ETH, a wait of over 25 days",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/j1rqi07dr9"
+          ]
+        ]
+      },
+      {
+        "title": "David Chaum releases Q-Proof to tie post-quantum keys to existing BTC without a fork",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/inq2nc1gsnio"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/14/david-chaum-launches-q-proof-a-free-no-fork-app-that-ties-bitcoin-to-post-quantum-keys/"
+          ]
+        ]
+      },
+      {
+        "title": "Vitalik Buterin floats wallets with a two-day window to cancel transfers",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud"
+          ]
+        ]
+      },
+      {
+        "title": "Bitwise plans 10 crypto ETPs for Italian retail investors from January 11, 2027",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market"
+          ]
+        ]
+      },
+      {
+        "title": "EFG Bank pilots tokenized structured notes and money market funds on Solana",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-efg-bank-solana-tokenized-trades-sbi-1214/"
+          ]
+        ]
+      },
+      {
+        "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-etherscan-nemesiis-server-breach-1214/"
+          ]
+        ]
+      },
+      {
+        "title": "Conflux says its network is back to normal after an emergency hard fork",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/14/conflux-network-back-to-normal-after-v3-2-0-hard-fork-cfx-deposits-still-paused/"
+          ]
+        ]
+      }
+    ]
   }
 ]
