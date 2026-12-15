@@ -16560,5 +16560,427 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-15",
+    "title": "Dec 15, 2026: OCC opens GENIUS Act stablecoin applications, Bank of England finalizes sterling stablecoin rules, Japan LDP stablecoin proposal",
+    "pub": "2026-12-16T08:00:00+09:00",
+    "summary": "The U.S. OCC opened applications for stablecoin issuer approvals and waivers ahead of the GENIUS Act taking effect on January 18, 2027. The Bank of England finalized its rules for systemic sterling stablecoins, and a Japanese ruling party team asked that stablecoins be usable wherever the law calls for money. Also: 24 U.S. states sued the CFTC over prediction markets, and bitcoin fell to its lowest level since December 5.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-15/stablecoin-today_2026-12-15.mp3",
+    "bytes": 5671052,
+    "seconds": 472.511333,
+    "notes": [
+      {
+        "title": "U.S. OCC opens stablecoin issuer approval and waiver applications under the GENIUS Act",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/634798"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
+          ]
+        ]
+      },
+      {
+        "title": "Bank of England finalizes rules for systemic sterling stablecoins, with a temporary 40 billion pound cap per product",
+        "sources": [
+          [
+            "Bank of England",
+            "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+          ]
+        ]
+      },
+      {
+        "title": "Japan LDP team's second on-chain finance proposal asks that stablecoins be usable wherever the law calls for money",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/634936"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752296"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/396595/"
+          ]
+        ]
+      },
+      {
+        "title": "Japan FSA proposes rules as the travel rule extends to some trust-type stablecoins",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752283"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/7hkjko5rrjuu"
+          ]
+        ]
+      },
+      {
+        "title": "Circle applies for a Brazil VASP license and plans a Sao Paulo office",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/usdc-issuer-circle-seeks-new-brazilian-vasp-license-and-office-plans/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/cpjnwud69i_e"
+          ]
+        ]
+      },
+      {
+        "title": "Bloomberg estimates Tether's excess reserves could fall about 76% at recent gold and bitcoin lows",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752323"
+          ]
+        ]
+      },
+      {
+        "title": "Kraken launches Onchain Borrow for USDC loans backed by bitcoin via Tydro",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/634804"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/za43bnvua96"
+          ]
+        ]
+      },
+      {
+        "title": "Binance Japan lists USDS and SAPIEN, both firsts for a Japanese exchange",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/634700"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/496wakut_2cg"
+          ]
+        ]
+      },
+      {
+        "title": "Japan's National Tax Agency finds 15.6 billion yen in unreported crypto income",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/396626/"
+          ]
+        ]
+      },
+      {
+        "title": "Metaplanet's auditor Yamabuki steps down; Forvis Mazars Japan appointed temporarily",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/396599/"
+          ]
+        ]
+      },
+      {
+        "title": "1,600 BTC moved from addresses believed to be Metaplanet's, mostly to Coinbase Prime",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752270"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/dp7cyzdx7b0"
+          ]
+        ]
+      },
+      {
+        "title": "24 U.S. states sue to block the CFTC's prediction market rule",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752300"
+          ]
+        ]
+      },
+      {
+        "title": "Massachusetts high court finds Kalshi sports contracts are not swaps, upholds state injunction",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/0tq6mzhm4"
+          ]
+        ]
+      },
+      {
+        "title": "ESMA urges users of unauthorized crypto firms to consider moving assets",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/mica-rules-tighten-across-europe-as-esma-warns-crypto-users-about-unauthorized-firms/"
+          ]
+        ]
+      },
+      {
+        "title": "AUSTRAC cancels crypto ATM operator Cryptolink's registration",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/austrac-cancels-cryptolink-registration-shuts-100-atms/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin falls as low as $43,650, lowest since December 5",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/crypto-market-falls-4-3-to-1-719t-as-bitcoin-and-ethereum-extend-losses/"
+          ]
+        ]
+      },
+      {
+        "title": "Trump Media sends 600 BTC to Binance over four days, Lookonchain says",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/trump-media-moves-28-4m-in-bitcoin-to-binance-over-four-days/"
+          ]
+        ]
+      },
+      {
+        "title": "Zcash plans NU8 mainnet activation with post-quantum signatures on December 17",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/zcash-prepares-dec-17-upgrade-with-quantum-resistant-addresses-and-sapling-changes/"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum launches hegota-devnet-0 to test post-quantum security on both layers",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752187"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/2tbj4ku8us"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/14/ethereum-launches-hegota-devnet-0-for-post-quantum-security-tests/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin developer proposes Golditree, a two-stage soft fork adding post-quantum signatures",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752304"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/14/bitcoin-developer-proposes-golditree-soft-fork-to-harden-cryptography/"
+          ]
+        ]
+      },
+      {
+        "title": "Gemini moves bitcoin and Zcash change to fresh addresses against quantum risk",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/gemini-moves-to-protect-bitcoin-and-zcash-from-quantum-computing-threat-after-nsa-warning/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/sjqex101b5y"
+          ]
+        ]
+      },
+      {
+        "title": "Vitalik Buterin proposes a 160-bit security target for Ethereum",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security"
+          ]
+        ]
+      },
+      {
+        "title": "Swissquote and Taurus send USDC on Circle's Arc with a post-quantum signature",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362"
+          ]
+        ]
+      },
+      {
+        "title": "Banque de France and Euroclear launch tokenized commercial paper platform",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/c9kp5kw0jzwc"
+          ]
+        ]
+      },
+      {
+        "title": "Hong Kong launches wholesale CBDC payments for after-hours derivatives margin",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading"
+          ]
+        ]
+      },
+      {
+        "title": "NantX wins FINRA approval for a blockchain-settled stock trading system, WSJ reports",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752287"
+          ]
+        ]
+      },
+      {
+        "title": "Velocity, formerly Drift, to shut down at year-end; $150 million recovery plan ends",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/14/from-285m-exploit-to-shutdown-drift-winds-down-velocity-exchange/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/grzbgiw34wj4"
+          ]
+        ]
+      },
+      {
+        "title": "Crypto hacks hit a record in 2026: CertiK counts $9.6 billion, TRM Labs about $9 billion",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-trm-labs-crypto-hacks-record-2026-1215/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/pcxzmnfcnc"
+          ]
+        ]
+      },
+      {
+        "title": "Ledger traces its signing flaw to a random number function in its operating system",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/bitpanda-confirms-37m-kaspa-transfer-tied-to-ledger-flaw-says-kas-balances-are-safe/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/cbs296511ejf"
+          ]
+        ]
+      },
+      {
+        "title": "New leak at Trezor's shipping partner exposes data on 114,133 customers",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/634951"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. DOJ disrupts Akira ransomware group; more than $3 million in USDT seized",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/15/doj-seizes-3m-in-usdt-as-global-operation-disrupts-akira-ransomware/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/vze-8rw18z"
+          ]
+        ]
+      }
+    ]
   }
 ]
