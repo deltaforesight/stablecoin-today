@@ -17547,5 +17547,354 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-18",
+    "title": "Dec 18, 2026: Japan drops tax filing for trust-type stablecoins, UBS launches stablecoin reserve fund, Justin Sun and CZ on USD1",
+    "pub": "2026-12-19T08:00:00+09:00",
+    "summary": "Japan's ruling parties plan to scrap beneficiary reports that held back trust-type stablecoins, UBS launched a reserve fund for stablecoin issuers, Russia's lower house passed a VAT exemption for stablecoins, and Justin Sun urged USD1 holders to switch while CZ said his conversion happened long ago. Also: the Bank of Japan raised rates to 1.5%, Block agreed to a $964 million settlement with the US Justice Department, and Kraken's parent unveiled xPO tokens for private company shares.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-18/stablecoin-today_2026-12-18.mp3",
+    "bytes": 5752556,
+    "seconds": 479.287333,
+    "notes": [
+      {
+        "title": "Japan's ruling parties drop beneficiary reports for trust-type stablecoins and exclude crypto ETFs from NISA",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397136/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752765"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397157/"
+          ]
+        ]
+      },
+      {
+        "title": "UBS Asset Management launches a liquid reserves fund for stablecoin issuers, tokenized share class planned for early 2027",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/gv6_fb2jx96"
+          ]
+        ]
+      },
+      {
+        "title": "Russia's lower house passes VAT exemption for qualifying stablecoin transactions",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/x4z2r2wwmhx2"
+          ]
+        ]
+      },
+      {
+        "title": "US court releases Tether from freeze order on about $526 million tied to scam operations",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/2vqwt3e25"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ehkl0kzlwqe"
+          ]
+        ]
+      },
+      {
+        "title": "Justin Sun urges USD1 holders to switch; CZ says his USD1 conversion happened long ago",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/18/justin-sun-warns-usd1-holders-holding-usd1-is-simply-not-safe/"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/18/binances-cz-denies-narrative-that-he-dumped-2b-of-trumps-usd1-for-bitcoin/"
+          ]
+        ]
+      },
+      {
+        "title": "Carrefour makes its first intra-group cross-border transfer in USDC",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/5a23uhrazxj"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. Bank processes its first institutional fund subscription paid in USDC",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/x_gnmbuyi"
+          ]
+        ]
+      },
+      {
+        "title": "Datachain and HashPort complete first phase of privacy-preserving stablecoin payments for shops",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397217/"
+          ]
+        ]
+      },
+      {
+        "title": "JCBA proposes private certification for self-custody wallets",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397208/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752806"
+          ]
+        ]
+      },
+      {
+        "title": "bitbank restricts crypto transfers with KuCoin after EU sanctions",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397165/"
+          ]
+        ]
+      },
+      {
+        "title": "Metaplanet's extraordinary shareholders' meeting adjourned to December 30 for lack of quorum",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397120/"
+          ]
+        ]
+      },
+      {
+        "title": "Block agrees to $964 million deferred prosecution deal over Cash App AML failures",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures"
+          ]
+        ]
+      },
+      {
+        "title": "Bitget receives full VASP license from Dubai's VARA",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara"
+          ]
+        ]
+      },
+      {
+        "title": "Vietnam requires real-time trade disclosure and daily reports from crypto providers",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/fw1i3kftni"
+          ]
+        ]
+      },
+      {
+        "title": "Bank of Japan raises its policy rate to 1.5%",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+          ]
+        ]
+      },
+      {
+        "title": "Ether retakes No. 2 by market value from USDT",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below"
+          ]
+        ]
+      },
+      {
+        "title": "JPMorgan says quantum fears pushed bitcoin positioning to extremely bearish levels",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
+          ]
+        ]
+      },
+      {
+        "title": "Kraken parent Payward unveils xPO tokens for private company shares",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
+          ]
+        ]
+      },
+      {
+        "title": "Base forms a post-quantum working group with 33 members",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap"
+          ]
+        ]
+      },
+      {
+        "title": "Binance sets post-quantum roadmap and cold wallet migration target",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
+          ]
+        ]
+      },
+      {
+        "title": "Circle launches PQ Registry for existing wallets",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752736"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin developers release revised Waystone quantum proposal",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+          ]
+        ]
+      },
+      {
+        "title": "Solana moves post-quantum asset protection and consensus safety to February 2027",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/635728"
+          ]
+        ]
+      },
+      {
+        "title": "XRP Ledger tests four post-quantum signature schemes on testnet",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752684"
+          ]
+        ]
+      },
+      {
+        "title": "Bittensor moves validators to post-quantum signatures",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
+          ]
+        ]
+      },
+      {
+        "title": "S&P Global rates Ethereum the lowest-risk of four blockchains",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943"
+          ]
+        ]
+      },
+      {
+        "title": "Eigen Labs scales back crypto operations to focus on AI",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
+          ]
+        ]
+      },
+      {
+        "title": "Aave weighs up to 39,639 ETH to clear Kelp-related bad debt on Ethereum",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase opens futures to retail investors in Australia",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia"
+          ]
+        ]
+      },
+      {
+        "title": "FBI warns of North Korean TraderTraitor's fake CITA Lab recruiting",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
+          ]
+        ]
+      },
+      {
+        "title": "About 540,000 USDC drained from a dormant Drift V1 refund vault",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/18/drift-v1-exploit-attacker-drains-540k-usdc-from-dormant-solana-vault/"
+          ]
+        ]
+      },
+      {
+        "title": "ESET finds iPhone malware targeting more than 150 crypto wallets",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752682"
+          ]
+        ]
+      },
+      {
+        "title": "Ledger customer data exposed in Yotpo breach",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/18/ledger-customer-names-emails-and-order-details-exposed-in-yotpo-breach/"
+          ]
+        ]
+      },
+      {
+        "title": "Mercado Bitcoin resumes deposits and withdrawals for 191 of 220 tokens",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/1ly4jx95w"
+          ]
+        ]
+      }
+    ]
   }
 ]
