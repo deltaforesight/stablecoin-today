@@ -17896,5 +17896,285 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-19",
+    "title": "Dec 19, 2026: France drops stablecoin swap tax from 2027 budget, Tether points to $20 billion portfolio, Witkoff hits back at Justin Sun over USD1",
+    "pub": "2026-12-20T08:00:00+09:00",
+    "summary": "France passed its 2027 budget without a tax on swaps into stablecoins, Tether pointed to a separate $20 billion portfolio that could add to USDT's backing, and World Liberty Financial's CEO defended USD1 against Justin Sun. Also: the IRS paused withholding on staking rewards paid to foreign investors, SEC staff cleared Equiniti and Bullish share tokenization, Ethereum trimmed its Hegota upgrade to focus on quantum security, and Bloomberg reported Binance tied its October theft to a fake CITA Lab job interview.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-19/stablecoin-today_2026-12-19.mp3",
+    "bytes": 4976684,
+    "seconds": 414.631333,
+    "notes": [
+      {
+        "title": "France passes 2027 budget without stablecoin swap tax or self-custody wallet reporting",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/lr8_mn5cww"
+          ]
+        ]
+      },
+      {
+        "title": "Tether points to a separate $20 billion portfolio to add to USDT's backing",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
+          ]
+        ]
+      },
+      {
+        "title": "World Liberty CEO Zach Witkoff defends USD1 and calls Justin Sun a serial liar",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/18/world-liberty-ceo-defends-usd1-as-sun-raises-freeze-and-seizure-risks/"
+          ]
+        ]
+      },
+      {
+        "title": "IRS Notice 2027-4: no withholding on qualifying staking rewards paid to foreign investors",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752832"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-irs-notice-2027-4-staking-foreign-withholding-1219/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/pl-vj4hkbeh"
+          ]
+        ]
+      },
+      {
+        "title": "SEC staff no-action letter for Equiniti and Bullish share tokenization",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-sec-rescinds-rule-611-equiniti-bullish-digital-shares-1219/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
+          ]
+        ]
+      },
+      {
+        "title": "Binance and Bybit cut off KuCoin and others under EU Russia sanctions",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/fxvro59qcw4k"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/19/bybit-joins-binance-in-cutting-off-kucoin-under-eus-22nd-russia-sanctions-package/"
+          ]
+        ]
+      },
+      {
+        "title": "Texas approves new transmission fee rules for large power users including bitcoin miners",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/bt81z7eve"
+          ]
+        ]
+      },
+      {
+        "title": "Army sergeant who won $400,000 on Polymarket Maduro bets convicted of wire fraud",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin tops $47,000 and ether gains about 10% as $313 million in shorts are liquidated",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-47000-eth-etf-outflow-1219/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+          ]
+        ]
+      },
+      {
+        "title": "Tokenized money market funds pass $3 billion in SEC data",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752830"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum drops 20 Hegota proposals to prioritize post-quantum security",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752886"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752831"
+          ]
+        ]
+      },
+      {
+        "title": "Microsoft moves its post-quantum target to the end of 2027",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-microsoft-post-quantum-2027-1219/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752835"
+          ]
+        ]
+      },
+      {
+        "title": "Anchorage Digital tests a quantum-resistant bitcoin vault on mainnet",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752857"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/19/anchorage-digital-tests-quantum-resistant-bitcoin-vault-on-mainnet/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/w5nyd42gopk"
+          ]
+        ]
+      },
+      {
+        "title": "Binance adds USDC-settled perpetuals for gold, silver and chip stocks",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/6h6psxb_p88"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase makes its exchange a standalone unit under Luuk Strijers, sources say",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization"
+          ]
+        ]
+      },
+      {
+        "title": "Kalshi and five Native American tribes launch a prediction markets consortium",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187"
+          ]
+        ]
+      },
+      {
+        "title": "Bloomberg: Binance confirms a fake CITA Lab job interview preceded its October theft",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/13ikbslblr"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-fbi-cita-lab-tradertraitor-binance-1219/"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/19/binance-founder-cz-points-to-north-koreas-cita-lab-behind-6-3b-hack/"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase customer data involved in a security incident at ID vendor Au10tix",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-coinbase-au10tix-famima-breach-cyber-stocks-1219/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/xrw0ab3kl8n"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/18/coinbase-drops-id-verification-vendor-au10tix-after-security-incident/"
+          ]
+        ]
+      },
+      {
+        "title": "TON lending protocol EVAA freezes after an estimated $1.2 million drain",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/19/evaa-protocol-freezes-lending-platform-after-1-2m-drained-from-ton-main-pool/"
+          ]
+        ]
+      },
+      {
+        "title": "About 3.5 billion GALA minted through the Gala Games Ethereum bridge",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/19/gala-token-hit-by-second-gala-games-hack-in-four-months-after-3-5b-tokens-minted/"
+          ]
+        ]
+      },
+      {
+        "title": "IOTA to shut down IOTA EVM on January 31, 2027 after December exploits",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/18/iota-evm-to-shut-down-permanently-after-exploits-drain-312k-in-usdt/"
+          ]
+        ]
+      }
+    ]
   }
 ]
