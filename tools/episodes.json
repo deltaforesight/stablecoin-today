@@ -18176,5 +18176,112 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-20",
+    "title": "Dec 20, 2026: Senate confirms SEC and CFTC commissioners, Canton turns on post-quantum signatures, Gala Games bridge attacker nets $4.5 million",
+    "pub": "2026-12-21T08:00:00+09:00",
+    "summary": "No major stablecoin headlines today. The Senate confirmed four SEC and CFTC commissioners, U.S. spot bitcoin ETFs ended a six-day outflow streak, and Canton Network activated post-quantum signatures on mainnet. Also: Hyperliquid restricted KuCoin-linked wallets, and new details emerged on the Gala Games, Panoptic and EVAA exploits.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-20/stablecoin-today_2026-12-20.mp3",
+    "bytes": 2169836,
+    "seconds": 180.722667,
+    "notes": [
+      {
+        "title": "Senate confirms four SEC and CFTC commissioners",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+          ]
+        ]
+      },
+      {
+        "title": "Hyperliquid restricts website access for wallets that interacted with KuCoin",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/j0nsv6cn21"
+          ],
+          [
+            "Hyperliquid",
+            "https://app.hyperliquid.xyz/announcement/jvqh40k1va"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. spot bitcoin ETFs end six-day outflow streak; about $900 million out for the week",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-weekly-market-review-20261220/"
+          ],
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/20/bitcoin-etfs-shed-902m-in-five-days-as-ether-funds-attract-new-money/"
+          ]
+        ]
+      },
+      {
+        "title": "Canton Network activates ML-DSA-65 post-quantum signatures on mainnet",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/6_4p6ljb9"
+          ],
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/20/canton-network-activates-post-quantum-signing-on-mainnet-in-just-11-days/"
+          ]
+        ]
+      },
+      {
+        "title": "Gala Games bridge attacker minted about 188 billion GALA and netted about $4.5 million",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/cthjarsp70r"
+          ]
+        ]
+      },
+      {
+        "title": "Panoptic loses about 351,000 USDC from its V2 markets",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/32i3ricoicw"
+          ]
+        ]
+      },
+      {
+        "title": "EVAA says its $1.21 million loss came from a lending pool bug missed in audits",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+          ]
+        ]
+      },
+      {
+        "title": "CBC reports on a fake crypto exchange built with generative AI",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397334/"
+          ]
+        ]
+      }
+    ]
   }
 ]
