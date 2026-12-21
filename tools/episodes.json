@@ -18283,5 +18283,314 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-21",
+    "title": "Dec 21, 2026: Binance swaps USDT for USDC at 1:1, Kakao Pay and Coinbase explore a won stablecoin, MoonPay launches stablecoin Visa cards",
+    "pub": "2026-12-22T08:00:00+09:00",
+    "summary": "Binance launched a capped program that converts large holders' USDT into USDC at one to one with a 4% yield, Kakao Pay partnered with Coinbase on a Korean won stablecoin, and MoonPay will roll out stablecoin-linked Visa cards for businesses in January. Also: JPMorgan opens blockchain deposit accounts to Japanese banks, Hong Kong tightens rules on broker withdrawals, and Ethereum developers plan to suspend a slashing penalty over quantum concerns.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-21/stablecoin-today_2026-12-21.mp3",
+    "bytes": 4233068,
+    "seconds": 352.675333,
+    "notes": [
+      {
+        "title": "Binance launches USDT-to-USDC one-to-one conversion with 4% yield, capped at $1 billion",
+        "sources": [
+          [
+            "Binance",
+            "https://www.binance.com/en/support/announcement/detail/b4cf18c4900e4b1ea5f7c5d24e0ee0a3"
+          ]
+        ]
+      },
+      {
+        "title": "Kakao Pay partners with Coinbase to explore a Korean won stablecoin business",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/851d575sagv"
+          ]
+        ]
+      },
+      {
+        "title": "MoonPay to roll out stablecoin-linked Visa debit cards for businesses in January",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292"
+          ]
+        ]
+      },
+      {
+        "title": "Raiffeisen Bank International tests USDC-settled cross-border business payments",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/c_jnbudan"
+          ]
+        ]
+      },
+      {
+        "title": "JPMorgan to open blockchain deposit accounts to Japanese banks, Nikkei reports",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752972"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397437/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/6p5a85_mm"
+          ]
+        ]
+      },
+      {
+        "title": "Mercari adds trading in gold-linked Zipangu Coin",
+        "sources": [
+          [
+            "Neweconomy",
+            "https://www.neweconomy.jp/posts/636077"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397536/"
+          ]
+        ]
+      },
+      {
+        "title": "Metaplanet explains why its shareholder meeting missed the quorum",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397405/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752945"
+          ]
+        ]
+      },
+      {
+        "title": "Hong Kong SFC tells crypto brokers to halt withdrawals without safeguards",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards"
+          ]
+        ]
+      },
+      {
+        "title": "Bitget obtains a MiCA license in Austria",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitget-mica-austria-european-expansion"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/tgquuy68111"
+          ]
+        ]
+      },
+      {
+        "title": "European Commission presses Poland and Romania over MiCA-related national rules",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/cc7j-6895w5t"
+          ]
+        ]
+      },
+      {
+        "title": "OKX to freeze KuCoin transfers for EU customers",
+        "sources": [
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/21/okx-freezes-kucoin-transfers-for-eu-customers-after-eu-sanctions-package/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin slips below $46,000",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-btc-market-update-20261221/"
+          ]
+        ]
+      },
+      {
+        "title": "Top 20 U.S.-listed crypto stocks down about 45% this year at the median, Bloomberg reports",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752980"
+          ]
+        ]
+      },
+      {
+        "title": "Strategy buys 1,500 BTC, lifting holdings to 855,000 BTC",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million"
+          ],
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/21/michael-saylors-strategy-sold-629-5m-in-mstr-to-buy-1500-btc-strc-got-most-of-the-cash/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitmine reaches its goal of holding 5% of ether supply",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum ICO-era wallet moves 100,000 ETH after more than six years",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-ethereum-ico-og-moves-100000-eth-1221/"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum developers plan to suspend a slashing penalty over quantum concerns",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin developer proposes Hashstone, expanding his Hashcover plan, quantum upgrade",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/7chbu1s_0ah"
+          ]
+        ]
+      },
+      {
+        "title": "Aptos approves optional post-quantum signatures",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/bfibdb_4s"
+          ]
+        ]
+      },
+      {
+        "title": "Hyperliquid adds SLH-DSA signatures on HyperCore testnet",
+        "sources": [
+          [
+            "Neweconomy",
+            "https://www.neweconomy.jp/posts/635978"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/mnz7i49n-a4"
+          ]
+        ]
+      },
+      {
+        "title": "Quantum-exposed bitcoin falls by about 1.56 million BTC in a month",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=752937"
+          ]
+        ]
+      },
+      {
+        "title": "Delaware court backs late Ondo founder's mother in control fight; ONDO falls about 14%",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/aub63eyty"
+          ]
+        ]
+      },
+      {
+        "title": "DWS wins Luxembourg approval for tokenized money market fund structure",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/smnz711cr"
+          ]
+        ]
+      },
+      {
+        "title": "Attacker mints unbacked DOGE on doge.gay bridge, takes about $4.9 million",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+          ]
+        ]
+      },
+      {
+        "title": "TAC pauses TON bridge after estimated $4.97 million exploit",
+        "sources": [
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/21/tac-pauses-ton-bridge-after-4-97-million-exploit-tac-token-drops-82/"
+          ]
+        ]
+      },
+      {
+        "title": "NEAR block production slows; developers ship two emergency updates",
+        "sources": [
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/"
+          ]
+        ]
+      }
+    ]
   }
 ]
