@@ -18592,5 +18592,309 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-22",
+    "title": "Dec 22, 2026: Circle commits $300M to Variational, Bridge wins final OCC trust bank approval, House passes DEATH BETS Act",
+    "pub": "2026-12-23T08:00:00+09:00",
+    "summary": "Circle is committing $300 million to Variational and moving its Omni derivatives venue to Arc, Stripe's Bridge received final OCC approval for a national trust bank, and VanEck plans a tokenized money market fund for stablecoin issuers. Also: the US House passed the DEATH BETS Act, Daiwa Securities aims to register as a crypto exchange operator, and Korea's Bitmax plans to sell all its bitcoin for USDT.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-22/stablecoin-today_2026-12-22.mp3",
+    "bytes": 5218604,
+    "seconds": 434.786667,
+    "notes": [
+      {
+        "title": "Circle commits $300 million to Variational and moves its Omni derivatives venue to Arc",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/22/circle-invests-300m-in-variational-to-bring-omni-perpetuals-trading-to-arc/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal"
+          ]
+        ]
+      },
+      {
+        "title": "Stripe's Bridge receives final OCC approval for a national trust bank",
+        "sources": [
+          [
+            "Bridge",
+            "https://www.bridge.xyz/blog/bridge-receives-occ-final-approval"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/q4lz6he_x"
+          ]
+        ]
+      },
+      {
+        "title": "VanEck plans a tokenized money market fund, VAULT, aimed at stablecoin issuers",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund"
+          ]
+        ]
+      },
+      {
+        "title": "JDAP, founded by former Binance Japan head Takeshi Chino, plans a trust-type yen stablecoin with UK Trust",
+        "sources": [
+          [
+            "Neweconomy",
+            "https://www.neweconomy.jp/posts/636213"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397644/"
+          ]
+        ]
+      },
+      {
+        "title": "South Korea's ruling party reportedly plans a won stablecoin payments bill early next year",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ce6s4fj_ca"
+          ]
+        ]
+      },
+      {
+        "title": "Curve pauses new borrowing on some LlamaLend crvUSD markets as a precaution",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/22/curve-pauses-new-borrowing-on-some-llamalend-markets-after-recent-findings/"
+          ]
+        ]
+      },
+      {
+        "title": "Daiwa Securities aims to register as a crypto exchange operator by mid fiscal 2027",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753010"
+          ],
+          [
+            "Neweconomy",
+            "https://www.neweconomy.jp/posts/636188"
+          ]
+        ]
+      },
+      {
+        "title": "Nomura's Laser Digital has largely stopped trading, Bloomberg reports",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753096"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397629/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitbank and CoinPost test ongoing monitoring of listed tokens",
+        "sources": [
+          [
+            "Neweconomy",
+            "https://www.neweconomy.jp/posts/636333"
+          ]
+        ]
+      },
+      {
+        "title": "US House passes the DEATH BETS Act, sending it to the president",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
+          ]
+        ]
+      },
+      {
+        "title": "Delaware court orders Galaxy Digital to pay BitGo $100 million plus interest",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
+          ]
+        ]
+      },
+      {
+        "title": "DOJ shuts down 48 websites allegedly tied to a crypto Ponzi-style scheme",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459"
+          ]
+        ]
+      },
+      {
+        "title": "Russia's lower house passes prison terms of up to five years for illegal mining",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin trades near $45,000; spot bitcoin ETFs see $217 million in outflows, ether ETFs a third day of inflows",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/fhd1gadyue"
+          ]
+        ]
+      },
+      {
+        "title": "Glassnode: bitcoin realized cap falls 6.2% in a month, the largest drop since 2020",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753180"
+          ]
+        ]
+      },
+      {
+        "title": "Korea's Bitmax plans to sell all 551.5 BTC for USDT",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753142"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Tom Lee confirms Bitmine has finished buying ether",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum L2 Eclipse to shut down on March 31, 2027",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch"
+          ]
+        ]
+      },
+      {
+        "title": "Bitmine forms a post-quantum alliance with institutional custodians",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/22/nine-crypto-firms-join-bitmines-ethereum-post-quantum-security-push/"
+          ]
+        ]
+      },
+      {
+        "title": "Stacks moves its quantum-resistant signing target to Q1 2027",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027"
+          ]
+        ]
+      },
+      {
+        "title": "Starknet lets accounts switch to quantum-resistant signatures in one transaction",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753032"
+          ]
+        ]
+      },
+      {
+        "title": "BitGo: over 87% of custodied bitcoin sits in addresses without exposed public keys",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753034"
+          ]
+        ]
+      },
+      {
+        "title": "Anthropic is developing a framework for staged disclosure of cryptographic weaknesses",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753011"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Kraken parent names Virgo and Abra as first xPO issuers",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform"
+          ]
+        ]
+      },
+      {
+        "title": "Arch Network acquires Velox for $35 million",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Ondo Finance's acting chair plans a search for a permanent CEO",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win"
+          ]
+        ]
+      },
+      {
+        "title": "Binance's Irish holding company reports EUR 2.8 billion pre-tax profit for 2025",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/22/binances-ireland-unit-reports-e2-8b-pre-tax-profit-in-eu-filing/"
+          ]
+        ]
+      },
+      {
+        "title": "Casa discloses a customer data breach; keys and funds unaffected",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach"
+          ]
+        ]
+      },
+      {
+        "title": "SynFutures on Base attacked, about $610,000 USDC drained per Blockaid",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/22/base-based-synfutures-reportedly-hit-as-attacker-drains-610k-usdc/"
+          ]
+        ]
+      }
+    ]
   }
 ]
