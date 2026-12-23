@@ -18896,5 +18896,325 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-23",
+    "title": "Dec 23, 2026: JPYC lifts Series B to about 6.6 billion yen, Ecuador passes stablecoin payments reform, Anthropic quantum notes lift bitcoin",
+    "pub": "2026-12-24T08:00:00+09:00",
+    "summary": "Japanese yen stablecoin issuer JPYC raised more funding, bringing its Series B total to about 6.6 billion yen, and Ecuador's National Assembly passed a reform that would bring dollar stablecoins into its payment system. Also: Anthropic's quantum research notes sent bitcoin above $49,000 and Zcash up about 25%, House committee leaders urged finance and crypto groups to adopt post-quantum cryptography, and a UAE-backed investor gave up its stake in World Liberty Financial.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-23/stablecoin-today_2026-12-23.mp3",
+    "bytes": 4923692,
+    "seconds": 410.226,
+    "notes": [
+      {
+        "title": "JPYC raises more from Pegasus Tech Ventures, bringing its Series B total to about 6.6 billion yen",
+        "sources": [
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/636531"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753284"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ax554qw3l-va"
+          ]
+        ]
+      },
+      {
+        "title": "Ecuador's National Assembly passes a reform bringing dollar stablecoins into its payment system",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/v9vpi3-72hts"
+          ],
+          [
+            "crypto.news",
+            "https://crypto.news/ecuador-stablecoin-payments-reform-reserve-requirements/"
+          ]
+        ]
+      },
+      {
+        "title": "Asset Management One and Ondo Finance sign an MOU to study tokenizing its ETFs",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753369"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397888/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/zcip2l30kw1"
+          ]
+        ]
+      },
+      {
+        "title": "Tokyo Financial Exchange, NS Solutions and N.Avenue to study listing crypto derivatives",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397811/"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/23/tokyo-financial-exchange-studies-crypto-futures-with-n-avenue-nippon-steel/"
+          ]
+        ]
+      },
+      {
+        "title": "Japan's National Tax Agency lets filers register their crypto valuation method on financial statement forms",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397894/"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-nta-crypto-tax-faq-2026/"
+          ]
+        ]
+      },
+      {
+        "title": "Mitsui raises the expected size of its first retail digital bond to about 5 billion yen",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397866/"
+          ]
+        ]
+      },
+      {
+        "title": "US House committee leaders urge 48 banking and crypto groups to move to post-quantum cryptography",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753204"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
+          ]
+        ]
+      },
+      {
+        "title": "UAE-backed investor donates its 49% World Liberty Financial stake to a US charitable trust, WSJ reports",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753417"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/23/uaes-sheikh-tahnoon-al-nahyan-exits-trumps-wlfi-transfers-49-stake-to-us-trust/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes"
+          ]
+        ]
+      },
+      {
+        "title": "ProPublica reports about $366 million moved from World Liberty Financial to wallets that appear linked to the Trump family",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753417"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/fs65eqbof"
+          ]
+        ]
+      },
+      {
+        "title": "CFTC sues California over its bid to ban Kalshi",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/oh59ca_1n"
+          ]
+        ]
+      },
+      {
+        "title": "China proposes extending its mining ban to the manufacture, sale and repair of mining machines",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban"
+          ]
+        ]
+      },
+      {
+        "title": "Ukraine's President Zelenskyy signs the crypto regulation law, effective July 1, 2027",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/23/ukraine-regulates-crypto-as-zelenskyy-signs-long-awaited-market-law/"
+          ]
+        ]
+      },
+      {
+        "title": "French working group proposes 17 steps to make Paris a tokenized stock hub by 2030",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group"
+          ]
+        ]
+      },
+      {
+        "title": "Anthropic publishes quantum research notes on Bitcoin and Zcash; bitcoin tops $49,000 and ZEC jumps about 25%",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753202"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/636593"
+          ]
+        ]
+      },
+      {
+        "title": "US November PCE inflation at 3.8%, core at 3.4%; bitcoin slips below $47,000",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/23/us-pce-inflation-holds-at-3-8-as-core-inflation-rises-to-3-4/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: wallet attributed to Trump Media sends 500 BTC to Bybit, on-chain analysts say",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753329"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-hut8-trump-media-btc-transfers-1223/"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum developers adopt PQ Orbit for quantum-resistant validator signatures",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade"
+          ]
+        ]
+      },
+      {
+        "title": "Zcash Foundation and nine other groups propose temporarily freezing the old Sapling pool from January 12",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753339"
+          ]
+        ]
+      },
+      {
+        "title": "Robinhood plans to make all customer crypto quantum-resistant by the end of 2027",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/xk0a2ev40"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase Wallet prompts Bitcoin users to move coins off previously used addresses",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/23/coinbase-wallet-urges-bitcoin-users-to-move-coins-over-quantum-risk/"
+          ]
+        ]
+      },
+      {
+        "title": "Sky co-founder Rune Christensen says leverage wiped out nearly all his wealth",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/0t4iko1i3u"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/23/sky-co-founder-says-leverage-wiped-out-nearly-all-his-wealth/"
+          ]
+        ]
+      },
+      {
+        "title": "CoinDesk staff discussed a possible sale by parent Bullish, Cointelegraph reports",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/x01x21uqdwu"
+          ]
+        ]
+      },
+      {
+        "title": "Gemini's clearinghouse to clear contracts for sports exchange JuiceX from January",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
+          ]
+        ]
+      },
+      {
+        "title": "Kraken lists WTIC, a token backed by WTI crude oil, for eligible US investors",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/sjgl_ekis6jj"
+          ]
+        ]
+      },
+      {
+        "title": "Paribu says about $13.6 million was stolen from its hot wallets and pledges to cover all losses",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/o6bq8hnbb"
+          ]
+        ]
+      }
+    ]
   }
 ]
