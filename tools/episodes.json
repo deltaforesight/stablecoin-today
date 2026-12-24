@@ -19216,5 +19216,317 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-24",
+    "title": "Dec 24, 2026: US Treasury finalizes GENIUS Act state rule, OCC weighs easing issuer buffer, Bank of Japan tests on-chain settlement",
+    "pub": "2026-12-25T08:00:00+09:00",
+    "summary": "The U.S. Treasury finalized its rule for state oversight of stablecoin issuers under the GENIUS Act, and the OCC said it is considering easing a twelve-month expense buffer for issuers. Singapore police and Tether recovered 3.8 million USDT within six hours. Also: the Bank of Japan tested settling blockchain trades with central bank reserves, Sberbank opened crypto trading to all customers, and the XRP Ledger moved its post-quantum timeline forward.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-24/stablecoin-today_2026-12-24.mp3",
+    "bytes": 5280812,
+    "seconds": 439.986,
+    "notes": [
+      {
+        "title": "US Treasury finalizes GENIUS Act rule for state stablecoin oversight",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-genius-act-treasury-state-rule-occ-backstop-1224/"
+          ]
+        ]
+      },
+      {
+        "title": "OCC considers revising its twelve-month operational backstop for stablecoin issuers",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753524"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
+          ]
+        ]
+      },
+      {
+        "title": "Bank of Korea survey: 71% of surveyed banks and brokers plan stablecoin partnerships or stakes",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
+          ]
+        ]
+      },
+      {
+        "title": "Singapore police and Tether recover 3.8 million USDT within six hours",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397958/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/nv1jsaacue"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase asks Canada to keep third-party stablecoin rewards outside its yield ban",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/24/coinbase-asks-canada-to-protect-third-party-stablecoin-rewards/"
+          ]
+        ]
+      },
+      {
+        "title": "Russia's central bank: most respondents see no need for dedicated stablecoin issuance rules",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ww4xiiijw"
+          ]
+        ]
+      },
+      {
+        "title": "Bank of Japan tests settling blockchain trades with central bank reserves",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397996/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753571"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-boj-ueda-ai-rate-hike-onchain-1224/"
+          ]
+        ]
+      },
+      {
+        "title": "Shinichiro Matsuo outlines six areas for blockchain post-quantum migration at an FSA study group",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398003/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753509"
+          ]
+        ]
+      },
+      {
+        "title": "IOSCO urges faster move to post-quantum cryptography",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/397946/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753535"
+          ]
+        ]
+      },
+      {
+        "title": "TRM Labs: record 73 crypto-related sanctions in 2026",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/zzy_s0vty4m"
+          ]
+        ]
+      },
+      {
+        "title": "Brazil's federal police indict former minister Paulo Guedes in crypto probe",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/24/brazil-indicts-former-minister-paulo-guedes-in-crypto-probe/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/prrfrt23yv2"
+          ]
+        ]
+      },
+      {
+        "title": "France opens a voluntary disclosure program for undeclared assets including crypto",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/9vcfn9hud"
+          ]
+        ]
+      },
+      {
+        "title": "Philippine central bank and SEC set up joint crypto supervision framework",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/7bbv8e6vnqz"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin rebounds above $48,000 ahead of a $9.4 billion options expiry",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-btc-rebounds-48000-etf-inflow-1224/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+          ]
+        ]
+      },
+      {
+        "title": "21Shares to close six US crypto ETFs",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/24/21shares-to-close-six-us-crypto-etfs-including-first-40-act-crypto-index-funds/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/oqsbib5k_y"
+          ]
+        ]
+      },
+      {
+        "title": "Citi to issue notes linked to BlackRock's spot bitcoin ETF",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753447"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ubmmipu13i"
+          ]
+        ]
+      },
+      {
+        "title": "SOL Strategies has sold about 35% of its SOL since September",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
+          ]
+        ]
+      },
+      {
+        "title": "Sberbank opens bitcoin and ether trading to all customers",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-sberbank-crypto-trading-app-1224/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753602"
+          ]
+        ]
+      },
+      {
+        "title": "XRP Ledger moves its post-quantum migration target to 2027",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-xrpl-post-quantum-2027-1224/"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753426"
+          ],
+          [
+            "あたらしい経済",
+            "https://www.neweconomy.jp/posts/636871"
+          ]
+        ]
+      },
+      {
+        "title": "OKX's X Layer enables post-quantum signature verification on mainnet",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/23/okxs-x-layer-activates-post-quantum-signature-verification-on-mainnet/"
+          ]
+        ]
+      },
+      {
+        "title": "Project Eleven tool flags admin-key quantum risk in 80 of the top 100 ERC-20 tokens",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753442"
+          ]
+        ]
+      },
+      {
+        "title": "Zcash Foundation urges FROST multisig users to move their ZEC",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/24/zcash-foundation-urges-frost-wallet-users-to-move-zec-immediately/"
+          ]
+        ]
+      },
+      {
+        "title": "Aave App adds US bank transfers with account and routing numbers",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/24/aave-app-adds-us-bank-transfers-with-account-and-routing-numbers/"
+          ]
+        ]
+      },
+      {
+        "title": "Butter Network Router V3 exploit drains about $2.8 million",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/24/butter-network-router-exploit-drains-2-8m-from-179-wallets-hits-tron/"
+          ]
+        ]
+      },
+      {
+        "title": "Evernode to shut down and relaunch after a hack",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753532"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/b9omuk8afb9v"
+          ]
+        ]
+      }
+    ]
   }
 ]
