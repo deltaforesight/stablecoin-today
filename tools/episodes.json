@@ -19528,5 +19528,222 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-25",
+    "title": "Dec 25, 2026: SBI's JPYSC opens to Ethereum Jan 6, Coinbase confirms bug theft, Bitcoin back above $50K",
+    "pub": "2026-12-26T08:00:00+09:00",
+    "summary": "SBI's trust-type yen stablecoin JPYSC will move to and from outside wallets on Ethereum from January 6, and JPYC will be accepted for fees at 51 virtual office locations. Coinbase confirmed attackers used a platform bug to take corporate funds, WalletConnect disclosed a breach, and Bitcoin reclaimed $50,000 on Christmas Day.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-25/stablecoin-today_2026-12-25.mp3",
+    "bytes": 3636620,
+    "seconds": 302.964667,
+    "notes": [
+      {
+        "title": "SBI's yen stablecoin JPYSC opens to Ethereum on January 6",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753797"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398194/"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-sbi-jpysc-public-chain-0106-1225/"
+          ]
+        ]
+      },
+      {
+        "title": "JPYC accepted for fees at 51 One Stop Business Center locations",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753741"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398219/"
+          ],
+          [
+            "Neweconomy",
+            "https://www.neweconomy.jp/posts/637054"
+          ]
+        ]
+      },
+      {
+        "title": "Japan plans to add crypto derivatives to margin interest tax exemption",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753790"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/df2i2p9cb"
+          ]
+        ]
+      },
+      {
+        "title": "Japan Blockchain Association submits nine tax requests",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753851"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398302/"
+          ]
+        ]
+      },
+      {
+        "title": "Zaif to delist Monacoin and three other tokens",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753882"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/7n7_ht-g7f1b"
+          ]
+        ]
+      },
+      {
+        "title": "SBI VC Trade restricts transfers with MEXC",
+        "sources": [
+          [
+            "Neweconomy",
+            "https://www.neweconomy.jp/posts/637061"
+          ]
+        ]
+      },
+      {
+        "title": "Rakuten Wallet ends Google Authenticator logins, moves to passkeys",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398295/"
+          ]
+        ]
+      },
+      {
+        "title": "enish ends its crypto treasury business",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753888"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/f6t-rk-gdu6"
+          ]
+        ]
+      },
+      {
+        "title": "Consumer Affairs Agency warns of AI crypto daily-yield pitches",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398129/"
+          ]
+        ]
+      },
+      {
+        "title": "UAE investors give up 49% stake in World Liberty's bank holding company, CNBC reports",
+        "sources": [
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/25/sheikh-tahnoon-backed-uae-investors-give-up-49-stake-in-trump-family-crypto-bank/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin reclaims $50,000; spot ETFs take in $281.7 million",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-reclaims-50000-options-expiry-1225/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+          ]
+        ]
+      },
+      {
+        "title": "Scroll DAO approves shift to a permissioned network for AI",
+        "sources": [
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/25/scroll-dao-approves-shift-to-a-private-permissioned-network-for-ai/"
+          ]
+        ]
+      },
+      {
+        "title": "SBI Global Asset Management to offer tokenized yen MMF in Singapore",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398283/"
+          ]
+        ]
+      },
+      {
+        "title": "Algorand to expand quantum-resistant signature options to five",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753657"
+          ]
+        ]
+      },
+      {
+        "title": "BNB Chain completes post-quantum transaction flow on testnet",
+        "sources": [
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/25/bnb-chain-shares-post-quantum-lessons-from-chapel-testnet/"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase confirms platform bug let attackers take corporate funds",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753893"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+          ]
+        ]
+      },
+      {
+        "title": "WalletConnect discloses internal systems breach",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753641"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398061/"
+          ]
+        ]
+      },
+      {
+        "title": "Gunzilla Games suspends all services after cyberattack",
+        "sources": [
+          [
+            "The Crypto Times",
+            "https://www.cryptotimes.io/2026/12/25/gunzilla-games-suspends-all-services-following-cyberattack/"
+          ]
+        ]
+      }
+    ]
   }
 ]
