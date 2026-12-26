@@ -19745,5 +19745,106 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-26",
+    "title": "Dec 26, 2026: Thailand may soften stablecoin wallet rule, Lido operator Launchnodes breached, North Korean hackers used US AI",
+    "pub": "2026-12-27T08:00:00+09:00",
+    "summary": "Thailand's regulators met Tether and Circle and may soften a draft rule limiting stablecoin transfers to the sender's own wallets, according to a former finance minister. Japan ordered high-priority government systems onto quantum-resistant cryptography by 2031, Lido operator Launchnodes is exiting its validators after a breach, and the Wall Street Journal reported North Korean hackers used US AI tools and breached Binance employees' computers.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-26/stablecoin-today_2026-12-26.mp3",
+    "bytes": 2532140,
+    "seconds": 210.931333,
+    "notes": [
+      {
+        "title": "Thai regulators may soften the same-name wallet rule for stablecoins after meeting Tether and Circle",
+        "sources": [
+          [
+            "TokenPost",
+            "https://www.tokenpost.com/news/regulation/82413"
+          ],
+          [
+            "cryptonews.net",
+            "https://cryptonews.net/news/legal/33949706/"
+          ]
+        ]
+      },
+      {
+        "title": "Japan orders high-priority government systems onto quantum-resistant cryptography by 2031",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753897"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-japan-government-post-quantum-2031-1226/"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-mynumber-card-quantum-risk/"
+          ]
+        ]
+      },
+      {
+        "title": "Tokyo Electric Power unit sold its bitcoin mining subsidiary; hot spring gas trial in Hokkaido",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398448/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/z8h1zvm7n"
+          ]
+        ]
+      },
+      {
+        "title": "zkLink will shut down zkLink Nova on January 25, 2027",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/26/zklink-sets-january-25-shutdown-for-nova-network-two-months-after-783k-exploit/"
+          ]
+        ]
+      },
+      {
+        "title": "Lido operator Launchnodes exits all Lido validators after a security breach",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-lido-launchnodes-breach-validators-exit-1226/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/4u6it7gwuldn"
+          ]
+        ]
+      },
+      {
+        "title": "WSJ: North Korean hackers used US AI tools and breached Binance employees' computers",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398453/"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-north-korea-hackers-ai-gemini-chatgpt-binance-1226/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/f2p2jzyg6"
+          ]
+        ]
+      }
+    ]
   }
 ]
