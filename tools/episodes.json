@@ -19846,5 +19846,69 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-27",
+    "title": "Dec 27, 2026: USDC's share on Solana falls to about 48%, Coinbase theft put at $86 million, Binance moves some users to Bhutan entity",
+    "pub": "2026-12-28T08:00:00+09:00",
+    "summary": "USDC on Solana has fallen about 40% since the end of 2025 and now makes up about 48% of the chain's stablecoins. The Block's on-chain analysis puts the Christmas Day theft from Coinbase at about $86 million, while Binance is moving some users to Bhutan-registered Binance Asia, an XRP Ledger developer proposes burning Ripple's locked XRP, and Antarctic Wallet reports a breach.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-27/stablecoin-today_2026-12-27.mp3",
+    "bytes": 2198348,
+    "seconds": 183.116,
+    "notes": [
+      {
+        "title": "USDC on Solana falls about 40% since end of 2025; share of chain's stablecoins now about 48%",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/e8by22k8szm4"
+          ],
+          [
+            "DefiLlama",
+            "https://defillama.com/stablecoins/Solana"
+          ]
+        ]
+      },
+      {
+        "title": "Binance moves some notified users to Bhutan-registered Binance Asia from January 1",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/26/binance-to-move-notified-users-to-bhutan-registered-binance-asia-from-january-1-2027/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/r_eil-dctabr"
+          ]
+        ]
+      },
+      {
+        "title": "XRP Ledger community developer proposes letting anyone burn Ripple's 30.8 billion locked XRP",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398543/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Coinbase Christmas Day theft put at about $86 million, above its latest quarterly operating income",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+          ]
+        ]
+      },
+      {
+        "title": "Kyrgyzstan's Antarctic Wallet breached; more than $2.4 million taken, company pledges full compensation",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/27/antarctic-wallet-hacked-over-2-4m-drained-across-multiple-chains-firm-vows-full-compensation/"
+          ]
+        ]
+      }
+    ]
   }
 ]
