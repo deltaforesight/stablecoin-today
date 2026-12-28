@@ -19910,5 +19910,348 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-28",
+    "title": "Dec 28, 2026: SBI's JPYSC pays for construction machinery, Nomura to sell Laser Digital, Mt. Gox moves $1.66B in bitcoin",
+    "pub": "2026-12-29T08:00:00+09:00",
+    "summary": "SBI Group completed a trial using its yen stablecoin JPYSC to pay for used construction machinery, a survey found about 4% of people in Japan and about 30% in the U.S. have held a stablecoin, and Russia's upper house approved a VAT exemption for qualifying USDT sales. Also: Nomura agreed to sell Laser Digital to Marex, the U.S. struck Cuba as bitcoin dipped to $47,676, and Mt. Gox moved about 34,358 BTC to new addresses.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-28/stablecoin-today_2026-12-28.mp3",
+    "bytes": 5317676,
+    "seconds": 443.048,
+    "notes": [
+      {
+        "title": "SBI Group completes a trial paying for used construction machinery with the yen stablecoin JPYSC",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398412/"
+          ]
+        ]
+      },
+      {
+        "title": "About 4% of people in Japan and about 30% in the U.S. have held a stablecoin, SBI survey finds",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398581/"
+          ]
+        ]
+      },
+      {
+        "title": "Russia's upper house approves VAT exemption for qualifying USDT sales",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/htgfaub130"
+          ]
+        ]
+      },
+      {
+        "title": "Bank of Korea plans a deposit token trial with nine banks and up to 500,000 participants",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ufs0_4-oq4un"
+          ]
+        ]
+      },
+      {
+        "title": "Sky proposes returning about 50.3 million USDS to its reserve",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/uvn4low9iep"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Nomura agrees to sell Laser Digital to Marex",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-nomura-laser-digital-marex-1228/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753978"
+          ]
+        ]
+      },
+      {
+        "title": "Japan plans 1.8 billion yen over three years to support on-chain finance use cases",
+        "sources": [
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398570/"
+          ]
+        ]
+      },
+      {
+        "title": "Myna Wallet and Fujitsu Japan to study on-chain benefit payments for local governments",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753966"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398610/"
+          ]
+        ]
+      },
+      {
+        "title": "Wallets said to belong to Metaplanet receive large bitcoin deposits; purchases unconfirmed",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753973"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-metaplanet-6210btc-inflow/"
+          ]
+        ]
+      },
+      {
+        "title": "South Korea's FSC sets out post-quantum transition plan; exchanges to add quantum risk to listing reviews from H2 2027",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027"
+          ]
+        ]
+      },
+      {
+        "title": "Vietnam grants its first crypto exchange license to SCEX",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex"
+          ]
+        ]
+      },
+      {
+        "title": "UK tax authority clarifies stamp duty reserve tax relief for tokenized funds",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax"
+          ]
+        ]
+      },
+      {
+        "title": "El Salvador intends to end its Freedom Visa by year-end, EU report says",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753954"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/tfp2ko3xog"
+          ]
+        ]
+      },
+      {
+        "title": "Colombia passes law letting people declare undisclosed crypto by paying 5%",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/7s09nd6lsn"
+          ]
+        ]
+      },
+      {
+        "title": "Israeli Air Force officer indicted over alleged Polymarket bets on Iran strikes",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/l-ubr6mph"
+          ]
+        ]
+      },
+      {
+        "title": "79 jurisdictions now committed to CARF crypto tax data exchange",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/gor7iuqjhgm"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/27/crypto-tax-data-sharing-expands-to-79-jurisdictions-us-starts-in-2029-india-yet-to-commit/"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. strikes Cuba; bitcoin dips to $47,676",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-us-strikes-cuba-bitcoin-47676-1228/"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398640/"
+          ]
+        ]
+      },
+      {
+        "title": "Mt. Gox moves about 34,358 BTC to new addresses",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+          ],
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-mtgox-moves-34358-btc-1228/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin mining difficulty posts its first yearly decline",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398556/"
+          ]
+        ]
+      },
+      {
+        "title": "Strategy skips bitcoin buys and repurchases $242.6 million of STRC",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/28/michael-saylors-strategy-skips-bitcoin-pours-242-6m-into-strc-buybacks-instead/"
+          ]
+        ]
+      },
+      {
+        "title": "Google adds safeguards against using Gemini to break widely used encryption",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753945"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-google-gemini-cryptanalysis-limit-1228/"
+          ]
+        ]
+      },
+      {
+        "title": "Sui DEX Turbos Finance shuts down",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/09b0lwzt0d0"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/28/sui-dex-turbos-finance-shuts-down-after-11-1b-in-cumulative-volume/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Wallets linked to the Coinbase theft made small withdrawals since August, Bitquery says",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=753927"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-coinbase-hack-rehearsal-since-august-1228/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Lido moves about 260,000 ETH away from Launchnodes",
+        "sources": [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+          ],
+          [
+            "NADA NEWS",
+            "https://www.nadanews.com/398558/"
+          ]
+        ]
+      },
+      {
+        "title": "GOPAX partly resumes deposits and withdrawals after 52 days",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/d030qbw98"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Paribu's interim report on the December 22 attack",
+        "sources": [
+          [
+            "Paribu",
+            "https://www.paribu.com/22-aralik-2026-on-bulgu-raporu"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/l9umaol3gwp8"
+          ]
+        ]
+      },
+      {
+        "title": "eCash warns a tampered Cashtab web wallet may have exposed seed phrases",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
+          ]
+        ]
+      },
+      {
+        "title": "Chinese authorities warn of crypto-mining malware targeting AI developers",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies"
+          ]
+        ]
+      }
+    ]
   }
 ]
