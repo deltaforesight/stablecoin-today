@@ -20253,5 +20253,235 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-29",
+    "title": "Dec 29, 2026: Ethena adds USAT to USDe, Russia's USDT VAT exemption becomes law, North Korea's record crypto theft",
+    "pub": "2026-12-30T08:00:00+09:00",
+    "summary": "Ethena added the U.S.-regulated stablecoin USAT as a mint, redeem and backing asset for USDe, one address holds about 93.6% of USDe on Avalanche, and Russia's VAT exemption for qualifying USDT trades became law. Also: Kazakhstan began adding mined bitcoin to its reserve, Ethereum set a January 7 upgrade to pause attester slashing, and South Korea's spy agency said North Korea stole a record 9.3 trillion won in crypto in 2026.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-29/stablecoin-today_2026-12-29.mp3",
+    "bytes": 4669388,
+    "seconds": 389.037333,
+    "notes": [
+      {
+        "title": "Ethena adds the U.S.-regulated stablecoin USAT as a mint, redeem and backing asset for USDe",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/28/ethena-adds-usat-as-mint-redeem-backing-asset-for-usde/"
+          ]
+        ]
+      },
+      {
+        "title": "One address holds about 93.6% of USDe on Avalanche with roughly 10x leverage",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/28/crypto-whale-holds-93-6-of-avalanches-usde-with-10x-leverage/"
+          ]
+        ]
+      },
+      {
+        "title": "Russia's VAT exemption for qualifying USDT trades becomes law; exchanges to withhold income tax from 2028",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes"
+          ]
+        ]
+      },
+      {
+        "title": "Metaplanet opens preregistration for a bitcoin rewards credit card issued by Nudge",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=754038"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card"
+          ]
+        ]
+      },
+      {
+        "title": "Kazakhstan starts adding locally mined bitcoin to its state crypto reserve",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/kazakhstan-feeds-locally-mined-bitcoin-into-state-reserve/"
+          ]
+        ]
+      },
+      {
+        "title": "Russia's criminal penalties for illegal crypto mining become law",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
+          ]
+        ]
+      },
+      {
+        "title": "South Korea's FSC eases network separation rules for blockchain use by financial firms",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955"
+          ]
+        ]
+      },
+      {
+        "title": "South Korea's FTC backs letting exchanges and issuers hire licensed market makers",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers"
+          ]
+        ]
+      },
+      {
+        "title": "Azerbaijan passes a crypto market law banning crypto payments",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/azerbaijan-bans-crypto-payments-as-parliament-passes-crypto-market-law/"
+          ]
+        ]
+      },
+      {
+        "title": "India says it has no plan for a comprehensive crypto exchange framework",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/no-crypto-regulation-framework-for-exchanges-in-india-stablecoins-unregulated-govt-in-rajya-sabha/"
+          ]
+        ]
+      },
+      {
+        "title": "Indian parliamentary panel finds no legal protection for customer crypto",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/crypto-user-funds-unprotected-in-india-as-9-exchanges-shut-parliament-panel-finds/"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin briefly tops $49,000 as the U.S. 10-year yield hits 5.09%",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-us-10-year-yield-5-09-treasury-auction-bitcoin-1229/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum to pause automatic attester slashing in a January 7 upgrade",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/ethereum-core-devs-plan-jan-7-upgrade-to-pause-attester-slashings/"
+          ]
+        ]
+      },
+      {
+        "title": "Lido proposes LIP-46 for quantum-resistant validator keys, vote from January 11",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition"
+          ]
+        ]
+      },
+      {
+        "title": "Draft PSBT standard for Bitcoin's BIP-360 quantum-resistant addresses",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=754034"
+          ]
+        ]
+      },
+      {
+        "title": "Aave DAO approves up to 39,639 ETH to clear Kelp exploit bad debt",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum"
+          ]
+        ]
+      },
+      {
+        "title": "LlamaRisk proposes speeding up a $477M leveraged staking-token unwind on Aave",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum L2 HPP to shut down and move to Base",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base"
+          ]
+        ]
+      },
+      {
+        "title": "Artemis shuts down its crypto business after sale to Token Terminal",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964"
+          ]
+        ]
+      },
+      {
+        "title": "North Korea stole a record 9.3 trillion won in crypto in 2026, South Korea's spy agency says",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-north-korea-crypto-theft-9-3-trillion-won-nis-1229/"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase attacker began preparing in May 2025, BitOK says",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
+          ]
+        ]
+      },
+      {
+        "title": "ZachXBT traces about $100M in extortion payments to Redact and Falcon",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/zachxbt-traces-100m-in-extortion-payments-to-data-theft-groups-redact-and-falcon/"
+          ]
+        ]
+      },
+      {
+        "title": "SlowMist flags $1.83M in suspicious outflows from Brasil Bitcoin",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/brasil-bitcoin-faces-scrutiny-after-1-83m-in-suspicious-wallet-outflows/"
+          ]
+        ]
+      }
+    ]
   }
 ]
