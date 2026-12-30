@@ -20483,5 +20483,267 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-30",
+    "title": "Dec 30, 2026: Polygon's $1T stablecoin year, US judge halts stock perps, South Korea blocks Naver-Dunamu deal",
+    "pub": "2026-12-31T08:00:00+09:00",
+    "summary": "Polygon said stablecoin transfers on its network passed $1 trillion in 2026, USDT's share of the crypto market stayed above 9% for a record 27 days, and Delhi police arrested 23 people over a suspected USDT money trail. Also: a US judge blocked the CFTC's approval of single-stock perpetual futures, South Korea blocked Naver Financial's takeover of Upbit operator Dunamu, and Bittensor halted block production after a suspected exploit.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-30/stablecoin-today_2026-12-30.mp3",
+    "bytes": 5440364,
+    "seconds": 453.280667,
+    "notes": [
+      {
+        "title": "Polygon's stablecoin transfers top $1 trillion in 2026",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments"
+          ]
+        ]
+      },
+      {
+        "title": "USDT's share of the crypto market stays above 9% for a record 27 days",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ue2uusaaih3"
+          ]
+        ]
+      },
+      {
+        "title": "Delhi police arrest 23 over a suspected USDT transaction trail of about $855 million",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/30/indias-delhi-police-arrest-23-over-suspected-inr-8000-crore-usdt-trail/"
+          ]
+        ]
+      },
+      {
+        "title": "US judge blocks CFTC approval of single-stock perpetual futures on Kalshi, Coinbase and Bitnomial",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi"
+          ],
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-coinbase-stock-perps-injunction-1230/"
+          ]
+        ]
+      },
+      {
+        "title": "South Korea's FTC blocks Naver Financial's takeover of Upbit operator Dunamu",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/tk5rg0ln2"
+          ]
+        ]
+      },
+      {
+        "title": "EU crypto platforms face a January 1 DAC8 deadline for existing users' tax details",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline"
+          ]
+        ]
+      },
+      {
+        "title": "India's Enforcement Directorate alleges CoinSwitch's operator bought about $5 billion of crypto offshore in breach of foreign exchange law",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/30/parliament-panel-report-names-coinswitch-operator-in-eds-inr-47000-crore-fema-case/"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/5v-iu9s8r"
+          ]
+        ]
+      },
+      {
+        "title": "Argentina bars crypto payments in its citizenship-by-investment program",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin trades near $48,600, on course for a first-ever second straight annual loss",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-first-two-year-loss/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033"
+          ]
+        ]
+      },
+      {
+        "title": "1,012 BTC withdrawn from 103 physical Casascius coins in 16 days",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-casascius-103-coins-1229/"
+          ]
+        ]
+      },
+      {
+        "title": "21Shares to stop trading three more US crypto ETFs, bringing January closures to nine",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january"
+          ]
+        ]
+      },
+      {
+        "title": "Solana lender Save shuts down, citing AI-driven security risks",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/30/solana-defi-protocol-save-to-shut-down-citing-rising-ai-driven-security-risks/"
+          ]
+        ]
+      },
+      {
+        "title": "Initia shuts down its blockchain and moves INIT to Ethereum",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
+          ]
+        ]
+      },
+      {
+        "title": "Zcash unveils Hinoki to make its privacy proofs quantum-resistant",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/zec-price-surges-8-7-as-zcash-announces-post-quantum-snark-for-nu9/"
+          ]
+        ]
+      },
+      {
+        "title": "Starknet plans to move settlement from Ethereum to its own quantum-resistant L1",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/29/starknet-plans-to-move-settlement-off-ethereum-to-post-quantum-l1/"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase director estimates Satoshi holds about 1.117 million BTC",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033"
+          ]
+        ]
+      },
+      {
+        "title": "Daily Bitcoin transactions pass one million for the first time",
+        "sources": [
+          [
+            "CRYPTO TIMES",
+            "https://crypto-times.jp/news-bitcoin-one-million-transactions/"
+          ]
+        ]
+      },
+      {
+        "title": "Bittensor halts block production amid a suspected exploit; co-founder pledges to make users whole",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/30/bittensor-co-founder-warns-of-continued-ai-attacks-after-12m-tao-exploit/"
+          ]
+        ]
+      },
+      {
+        "title": "Coinbase confirms an $87.5 million loss from its Christmas Day exploit",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/h30bbev-1sv"
+          ]
+        ]
+      },
+      {
+        "title": "Brasil Bitcoin suspends its platform after a suspected $6.7 million outflow",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
+          ]
+        ]
+      },
+      {
+        "title": "CEX.IO pauses deposits and withdrawals after unusual activity",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/30/cex-io-pauses-fiat-crypto-transactions-after-unusual-activity/"
+          ]
+        ]
+      },
+      {
+        "title": "Crypto hack losses reach a record $9.04 billion in 2026",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
+          ]
+        ]
+      },
+      {
+        "title": "BitMart's provisional liquidators and founder trade blame over unauthorized transfers",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers"
+          ]
+        ]
+      }
+    ]
   }
 ]
