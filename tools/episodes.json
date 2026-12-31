@@ -20745,5 +20745,250 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2026-12-31",
+    "title": "Dec 31, 2026: New York aligns stablecoin rules with GENIUS Act, NSA names cryptography to replace first, Bitcoin tops $51,500",
+    "pub": "2027-01-01T08:00:00+09:00",
+    "summary": "New York's financial regulator aligned its stablecoin rules with the GENIUS Act, and Russia's Sberbank reportedly issued a ruble-linked token on Ethereum. Five U.S. agencies named the cryptography to replace first, Bitcoin briefly topped $51,500 as Fed minutes showed further hikes expected, and Bitcoin developers revised the Waystone quantum upgrade proposal.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2026-12-31/stablecoin-today_2026-12-31.mp3",
+    "bytes": 4497740,
+    "seconds": 374.715333,
+    "notes": [
+      {
+        "title": "New York DFS aligns its stablecoin rules with the GENIUS Act, effective January 18",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+          ]
+        ]
+      },
+      {
+        "title": "Sberbank reportedly issues ruble-linked RUBS token on Ethereum",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/russias-sberbank-issues-ruble-pegged-rubs-token-on-ethereum/"
+          ]
+        ]
+      },
+      {
+        "title": "NSA and four other U.S. agencies name cryptography to replace first; NIST moves up its elliptic curve deadline to end-2027",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
+          ],
+          [
+            "The Block",
+            "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072"
+          ],
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=754045"
+          ]
+        ]
+      },
+      {
+        "title": "Trump signs the DEATH BETS Act, reportedly",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
+          ]
+        ]
+      },
+      {
+        "title": "Iran gives its central bank sole authority over crypto exchanges",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/iran-gives-central-bank-exclusive-authority-over-crypto-trading/"
+          ]
+        ]
+      },
+      {
+        "title": "FinCEN again delays its MEXC transfer ban, MEXC CEO says",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/65kc0jsj1o5q"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin briefly tops $51,500; Fed minutes show further hikes expected",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls"
+          ]
+        ]
+      },
+      {
+        "title": "Zcash tops $1,000",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/zcash-zec-price-rallies-past-1000-despite-co-founders-legacy-pool-warning/"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin active addresses fall to lowest since January 2019",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return"
+          ]
+        ]
+      },
+      {
+        "title": "Waystone revised to allow standalone secp256k1; three draft BIPs published",
+        "sources": [
+          [
+            "CoinPost",
+            "https://coinpost.jp/?p=754044"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum users to switch to quantum-safe keys without changing address",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064"
+          ]
+        ]
+      },
+      {
+        "title": "EF researcher claims AI-assisted method beats standard attack on P-521 and P-384",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography"
+          ]
+        ]
+      },
+      {
+        "title": "Aave clears Kelp-related bad debt on Ethereum Core",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/30/aave-clears-83-7m-in-bad-debt-on-ethereum-from-kelp-dao-hack/"
+          ]
+        ]
+      },
+      {
+        "title": "HashKey Exchange migrates cold wallets for quantum risks",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/30/hashkey-moves-510m-in-bitcoin-and-ethereum-over-quantum-risks/"
+          ]
+        ]
+      },
+      {
+        "title": "Bither wallet shuts down on January 1",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ygj1bo3vwge"
+          ]
+        ]
+      },
+      {
+        "title": "Kalshi denies WSJ report on market maker perks",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/p3zy6dqqxl"
+          ]
+        ]
+      },
+      {
+        "title": "Justin Drake urges Tornado Cash, RAILGUN and Privacy Pools users to withdraw",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/justin-drake-says-500m-exposed-urges-tornado-cash-railgun-pool-exits/"
+          ]
+        ]
+      },
+      {
+        "title": "Bittensor attack exploited a third-party library flaw; fix had shipped Dec. 10",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents"
+          ]
+        ]
+      },
+      {
+        "title": "Cambodia detains North Korean man over $1.2 billion in Bitcoin transfers",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin Tax discloses database breach",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/bitcoin-tax-discloses-database-breach-affecting-user-data-and-api-keys/"
+          ]
+        ]
+      },
+      {
+        "title": "Crypto.com says customer trading data may have leaked via vendor",
+        "sources": [
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/bgnxxmzh81w"
+          ]
+        ]
+      },
+      {
+        "title": "Kaspersky finds fake Android VPN app that steals wallet keys",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
+          ]
+        ]
+      }
+    ]
   }
 ]
