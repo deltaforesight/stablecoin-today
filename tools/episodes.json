@@ -20990,5 +20990,136 @@
         ]
       }
     ]
+  },
+  {
+    "guid": "stablecoin-today-2027-01-01",
+    "title": "Jan 01, 2027: Relay halts services after suspected $10.9M exploit, U.S. Bitcoin ETFs post first annual outflow, Bitcoin ends 2026 down 43.6%",
+    "pub": "2027-01-02T08:00:00+09:00",
+    "summary": "There were no major stablecoin headlines on New Year's Day. Cross-chain protocol Relay halted services after a suspected exploit, U.S. spot Bitcoin ETFs recorded their first year of net outflows, and Bitcoin ended 2026 down 43.6%. U.S. Central Command said it seized nearly $475 million in Iran-linked crypto, and Ethereum began retiring its oldest validator credentials.",
+    "audio_url": "https://github.com/deltaforesight/stablecoin-today/releases/download/ep-2027-01-01/stablecoin-today_2027-01-01.mp3",
+    "bytes": 2951756,
+    "seconds": 245.885333,
+    "notes": [
+      {
+        "title": "U.S. Central Command says it seized nearly $475 million in Iran-linked crypto in 2026, going to attack victims",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/centcom-says-475m-in-iran-linked-crypto-to-go-to-us-attack-victims/"
+          ]
+        ]
+      },
+      {
+        "title": "Sen. Blumenthal presses Polymarket's CEO over suspicious bets before the U.S. strikes on Cuba",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
+          ],
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/sen-blumenthal-presses-polymarket-over-suspicious-bets-before-cuba-strike/"
+          ]
+        ]
+      },
+      {
+        "title": "Follow-up: Coinbase files to add a December 2036 expiry to 58 blocked stock and ETF perpetual contracts",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2027/01/01/coinbase-files-new-rule-after-court-blocks-equity-perpetual-trading/"
+          ]
+        ]
+      },
+      {
+        "title": "U.S. spot Bitcoin ETFs post $7.29 billion in net outflows in 2026, their first annual outflow",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"
+          ]
+        ]
+      },
+      {
+        "title": "Bitcoin fails to hold $50,000 on New Year's Eve and ends 2026 down 43.6%",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"
+          ],
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+          ]
+        ]
+      },
+      {
+        "title": "Ethereum to retire 0x00 withdrawal credentials; about 8,500 remaining validators urged to convert",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/ethereum-starts-phasing-out-0x00-validators-holding-317300-eth/"
+          ]
+        ]
+      },
+      {
+        "title": "Polymarket hit by two outages on New Year's Day",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2027/01/01/polymarket-face-deposit-and-withdrawal-failures-on-new-year/"
+          ]
+        ]
+      },
+      {
+        "title": "Flipster International winds down, with a 1% monthly fee on balances from March 1",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2027/01/01/flipster-international-winds-down-sets-1-monthly-fee-from-march-1/"
+          ]
+        ]
+      },
+      {
+        "title": "Blueshift releases Afterglow, opt-in post-quantum finality checkpoints for Solana",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/solana-adds-quantum-resistant-finality-checks-with-blueshifts-afterglow/"
+          ]
+        ]
+      },
+      {
+        "title": "Crypto venture funding fell about 40% in 2026",
+        "sources": [
+          [
+            "The Block",
+            "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
+          ]
+        ]
+      },
+      {
+        "title": "Lido releases an early alpha of pqkeygen for post-quantum validator keys, testnet only",
+        "sources": [
+          [
+            "Crypto Times",
+            "https://www.cryptotimes.io/2026/12/31/lido-opens-post-quantum-ethereum-key-tool-to-hoodi-testnet-operators/"
+          ]
+        ]
+      },
+      {
+        "title": "Relay halts services across all chains after a suspected $10.9 million exploit",
+        "sources": [
+          [
+            "Cointelegraph",
+            "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"
+          ],
+          [
+            "bitbank",
+            "https://bitbank.cc/knowledge/breaking/article/ytfqs5xiazm"
+          ]
+        ]
+      }
+    ]
   }
 ]
